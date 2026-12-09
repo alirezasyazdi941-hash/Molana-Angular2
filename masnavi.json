@@ -1,0 +1,852 @@
+[
+  {
+    "id": "masnavi-01-neynameh",
+    "title": "نی‌نامه (آغاز مثنوی معنوی)",
+    "englishTitle": "The Song of the Reed (Prologue of the Masnavi)",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 1,
+    "number": "۱–۱۰",
+    "persian": {
+      "text": "بشنو از نی چون حکایت می‌کند\nاز جدایی‌ها شکایت می‌کند\nکز نیستان تا مرا ببریده‌اند\nدر نفیرم مرد و زن نالیده‌اند\nسینه خواهم شرحه‌شرحه از فراق\nتا بگویم شرح درد اشتیاق\nهر کسی کو دور ماند از اصل خویش\nباز جوید روزگار وصل خویش\nمن به هر جمعیتی نالان شدم\nجفت بدحالان و خوش‌حالان شدم\nهر کسی از ظن خود شد یار من\nاز درون من نجست اسرار من\nسر من از ناله من دور نیست\nلیک چشم و گوش را آن نور نیست\nتن ز جان و جان ز تن مستور نیست\nلیک کس را دید جان دستور نیست\nآتش است این بانگ نای و نیست باد\nهر که این آتش ندارد نیست باد\nآتش عشق است کاندر نی فتاد\nجوشش عشق است کاندر می فتاد",
+      "verses": [
+        {
+          "fa": "بشنو از نی چون حکایت می‌کند\nاز جدایی‌ها شکایت می‌کند",
+          "enLiteral": "Listen to the reed, how it tells a tale, complaining of separations.",
+          "enLiterary": "Hear the reed flute's lament as it weaves its tale of severance and longing.",
+          "enMeaning": "The human spirit, separated from its primordial source, speaks through grief and remembrance.",
+          "ambiguousTerms": [
+            {
+              "term": "نی (Ney)",
+              "noteFa": "«نی» در این بیت هم به سازِ چوبی اشاره دارد و هم استعاره‌ای از انسان کامل و جانِ تهی‌شده از خودخواهی است که دمِ حق از آن برمی‌خیزد.",
+              "noteEn": "Refers literally to the reed flute and metaphorically to the hollowed human soul emptied of ego so divine breath may sound through it."
+            }
+          ]
+        },
+        {
+          "fa": "کز نیستان تا مرا ببریده‌اند\nدر نفیرم مرد و زن نالیده‌اند",
+          "enLiteral": "Saying: Ever since they cut me from the reed-bed, man and woman have lamented in my cry.",
+          "enLiterary": "Since the day I was severed from the reed-marsh, men and women alike have wept at my song.",
+          "enMeaning": "All human beings recognize the ache of existential exile beneath every outward sorrow.",
+          "ambiguousTerms": [
+            {
+              "term": "نیستان (Neyestan)",
+              "noteFa": "جایگاه رویش نی؛ در زبان عرفانی نماد عالم معنا و مبدأ وحدت پیش از هبوط به کثرت است.",
+              "noteEn": "The reed-bed; traditionally read as the primordial spiritual realm before separation into multiplicity."
+            }
+          ]
+        },
+        {
+          "fa": "سینه خواهم شرحه‌شرحه از فراق\nتا بگویم شرح درد اشتیاق",
+          "enLiteral": "I want a breast torn to pieces by separation, so that I may utter the commentary of longing's pain.",
+          "enLiterary": "Give me a heart split open by longing, that I might voice the ache of desire.",
+          "enMeaning": "Understanding deep spiritual poetry requires lived sensitivity to longing rather than mere intellect.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "هر کسی کو دور ماند از اصل خویش\nباز جوید روزگار وصل خویش",
+          "enLiteral": "Whoever remains far from his origin seeks again the time of his union.",
+          "enLiterary": "Every exile far from home yearns to recover the season of return.",
+          "enMeaning": "Restlessness is framed not as pathology, but as memory of belonging.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "من به هر جمعیتی نالان شدم\nجفت بدحالان و خوش‌حالان شدم",
+          "enLiteral": "I wept in every gathering; I became the companion of the wretched and the joyful.",
+          "enLiterary": "In every assembly I poured out my lament, comrade to both the grieving and the glad.",
+          "enMeaning": "True empathy speaks across all human moods and conditions.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "هر کسی از ظن خود شد یار من\nاز درون من نجست اسرار من",
+          "enLiteral": "Everyone became my friend from his own opinion; none sought my secrets from within me.",
+          "enLiterary": "Each listener befriended me according to their own surmise, yet none searched my inward mystery.",
+          "enMeaning": "People often project their assumptions onto words and companions instead of listening deeply.",
+          "ambiguousTerms": [
+            {
+              "term": "ظن (Zann)",
+              "noteFa": "گمان و پندار شخصی در برابر معرفت مستقیم و شهود.",
+              "noteEn": "Personal conjecture or projection, contrasted with direct inward knowing."
+            }
+          ]
+        },
+        {
+          "fa": "سر من از ناله من دور نیست\nلیک چشم و گوش را آن نور نیست",
+          "enLiteral": "My secret is not far from my lament, yet eye and ear lack that light.",
+          "enLiterary": "My hidden truth lives within my very cry, though ordinary sight and hearing lack the light to perceive it.",
+          "enMeaning": "Meaning is present in expression, yet perception depends on inner receptivity.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "تن ز جان و جان ز تن مستور نیست\nلیک کس را دید جان دستور نیست",
+          "enLiteral": "Body is not veiled from soul, nor soul from body, yet no one is permitted to see the soul.",
+          "enLiterary": "Neither body hides from spirit nor spirit from body, yet the eye is not granted leave to behold the soul.",
+          "enMeaning": "The unseen dimension accompanies the visible world intimately rather than residing elsewhere.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "آتش است این بانگ نای و نیست باد\nهر که این آتش ندارد نیست باد",
+          "enLiteral": "This cry of the reed is fire, not wind; whoever lacks this fire, may he be naught.",
+          "enLiterary": "This voice of the reed is living fire, not empty air—hollow is the life untouched by its flame.",
+          "enMeaning": "Notice the Persian pun on «نیست باد»: both 'is not wind' and 'may it fade away'—a play on spiritual vitality.",
+          "ambiguousTerms": [
+            {
+              "term": "نیست باد (Nist bad)",
+              "noteFa": "جناس تامِ دوگانه: در مصراع اول «باد (هوا) نیست»، و در مصراع دوم دعای «فانی و بی‌مقدار باد».",
+              "noteEn": "Wordplay (tajnis): in the first hemistich 'it is not wind (bad)', in the second 'may [that person] be nothing (nist bad)'."
+            }
+          ]
+        },
+        {
+          "fa": "آتش عشق است کاندر نی فتاد\nجوشش عشق است کاندر می فتاد",
+          "enLiteral": "It is the fire of love that fell into the reed; it is the ferment of love that fell into the wine.",
+          "enLiterary": "It is love's own ember that kindled the reed; it is love's effervescence that stirs within the wine.",
+          "enMeaning": "Love is presented as the hidden creative force animating music, language, and existence.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Listen to the reed, how it tells a tale, complaining of separations: Since they cut me from the reed-bed, man and woman have lamented in my cry. I seek a heart torn open by longing, so I may speak the pain of desire. Whoever stays far from their origin seeks again the day of union. In every gathering I wept, companion to the troubled and the glad. Each became my friend out of their own conjecture, yet none sought my secrets from within me.",
+      "literaryText": "Hear the reed flute's lament as it weaves its tale of severance and longing. Since the day I was severed from the reed-marsh, men and women alike have wept at my song. Give me a heart split open by longing, that I might voice the ache of desire. Every exile far from home yearns to recover the season of return.",
+      "semanticText": "The Prologue opens the Masnavi by framing human longing not as an accident, but as remembrance of belonging—warning that listeners often hear only their own projections unless they listen with an open heart.",
+      "translator": "Jahan-e Molana Editorial Desk (with reference to R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["love", "separation", "longing", "origin", "listening", "self-knowledge"],
+      "topicsFa": ["عشق", "فراق", "وصل", "شناخت", "نی", "اصل خویش"],
+      "emotions": ["longing", "melancholy", "awakening", "hope"],
+      "keywords": ["نی", "نیستان", "فراق", "وصل", "عشق", "reed", "separation", "union", "longing"],
+      "source": "مثنوی معنوی، تصحیح رینولد ا. نیکلسون، دفتر اول، ابیات ۱ تا ۱۰",
+      "sourceEn": "Masnavi-ye Ma'navi, R.A. Nicholson Critical Edition, Book I, vv. 1–10",
+      "verification": "verified",
+      "verificationNoteFa": "متن فارسی مطابق نسخه انتقادی رینولد نیکلسون و نسخ خطی کهن مثنوی (نسخه قونیه ۶۷۷ ق) تأیید شده است.",
+      "verificationNoteEn": "Persian text verified against R.A. Nicholson's critical edition and the 1278 Konya manuscript."
+    },
+    "glossary": [
+      {
+        "term": "نی",
+        "transliteration": "Ney",
+        "meaningFa": "ساز بادی از نی بریده",
+        "meaningEn": "Reed flute",
+        "mysticalNoteFa": "نماد سالک یا انسان آگاه که از خودبینی خالی شده تا ندای حقیقت از او جاری شود.",
+        "mysticalNoteEn": "Symbol of the ego-emptied soul through which spiritual truth resounds."
+      },
+      {
+        "term": "فراق",
+        "transliteration": "Feraq",
+        "meaningFa": "دوری و جدایی",
+        "meaningEn": "Separation / estrangement",
+        "mysticalNoteFa": "احساس دوری از مبدأ وحدت که محرک حرکت درونی و جست‌وجو می‌شود.",
+        "mysticalNoteEn": "The felt distance from spiritual origin that awakens inner seeking."
+      },
+      {
+        "term": "ظن",
+        "transliteration": "Zann",
+        "meaningFa": "گمان و حدس شخصی",
+        "meaningEn": "Conjecture / projection",
+        "mysticalNoteFa": "برداشت ذهنی محدود که مانع دیدن ژرفای حقیقت دیگری می‌شود.",
+        "mysticalNoteEn": "Limited mental assumption that obscures direct understanding."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "نی بریده از نیستان، از درد جدایی خود شکایت می‌کند و می‌گوید هر کس از سرزمین و اصل خویش دور بیفتد، در آرزوی بازگشت می‌سوزد؛ اما شنوندگان اغلب به جای درک درون او، برداشت خود را به او نسبت می‌دهند.",
+        "en": "A cut reed complains of being severed from the reed-bed, noting that everyone separated from their homeland seeks return, while listeners interpret the song only through their own assumptions."
+      },
+      "literary": {
+        "fa": "مولانا مثنوی را بر خلاف سنت رایج با «حمد و نعت» نمی‌آغازد، بلکه با فعل امرِ «بشنو» مخاطب را مستقیماً به شنیدن دعوت می‌کند. استفاده از جناس «نیست باد» در بیت نهم و تکرار ردیف‌های موسیقایی «می‌کند / بریده‌اند / نالیده‌اند» ضرب‌آهنگی سوگوارانه و در عین حال گرم می‌سازد.",
+        "en": "Rather than opening with conventional praise, the Masnavi begins abruptly with the imperative 'Listen!' (Beshnov). Wordplay like 'nist bad' (not wind / may it cease) and resonant internal rhymes create an intimate musical cadence."
+      },
+      "mystical": {
+        "fa": "در سنت شرح مثنوی (از جمله شارحانی چون خوارزمی و انقروی)، «نی» تمثیل روح انسانی است که از عالم معنا («نیستان») بریده شده و «آتش عشق» عامل بیداری و پالایش آن است. البته این قرائت یکی از سنت‌های تفسیری معتبر است و متن خود چندلایگی معنایی را باز می‌گذارد.",
+        "en": "Classical commentators (such as Khwarazmi and Anqaravi) often read the reed as the human spirit separated from the realm of meaning, awakened by love's fire—while recognizing that the poem's imagery intentionally holds multiple resonant layers."
+      },
+      "philosophical": {
+        "fa": "این ابیات به مسئلهٔ «ازخودبیگانگی» و محدودیت ادراک انسانی می‌پردازد: چگونه می‌توانیم از پیش‌داوری‌های خود («ظن خود») فراتر برویم تا دیگری و جهان را آن‌گونه که هست بشنویم؟",
+        "en": "Philosophically, the prologue confronts alienation and hermeneutic humility: how do we step beyond our own projections ('zann') to truly hear another voice?",
+        "questionsFa": [
+          "در زندگی روزمره، چه زمانی احساس «دوری از اصل خویش» را تجربه کرده‌اید؟",
+          "چگونه می‌توانیم دیگران را فراتر از «ظنِ خود» بشنویم؟"
+        ],
+        "questionsEn": [
+          "When have you felt a quiet longing for a sense of inner home?",
+          "Where might your assumptions ('zann') keep you from hearing someone's deeper story?"
+        ]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "1-longing",
+      "mirrorTags": ["meaning-of-longing", "feeling-understood"],
+      "letterTopics": ["longing", "peace", "alienation"]
+    }
+  },
+  {
+    "id": "masnavi-01-love-and-reason",
+    "title": "جمله معشوق است و عاشق پرده‌ای",
+    "englishTitle": "All Is the Beloved, and the Lover Is a Veil",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 1,
+    "number": "۳۰–۳۵، ۱۱۰–۱۱۴",
+    "persian": {
+      "text": "جمله معشوق است و عاشق پرده‌ای\nزنده معشوق است و عاشق مرده‌ای\nچون نباشد عشق را پروای او\nاو چو مرغی ماند بی‌‌پر وای او\nمن چگونه هوش دارم پیش و پس\nچون نباشد نور یارم پیش و پس\nعشق می‌خواهد که این سخن بیرون بود\nآینه غماز نبود چون بود\nآینه‌ات دانی چرا غماز نیست\nزان‌که زنگار از رخش ممتاز نیست",
+      "verses": [
+        {
+          "fa": "جمله معشوق است و عاشق پرده‌ای\nزنده معشوق است و عاشق مرده‌ای",
+          "enLiteral": "All is the Beloved and the lover is a veil; the living one is the Beloved and the lover is a dead thing.",
+          "enLiterary": "All is the Beloved—the lover is but a veil; true life belongs to the Beloved, while the separate self is lifeless.",
+          "enMeaning": "Ego-centered striving is merely a screen; vitality flows from what is deeply loved and real.",
+          "ambiguousTerms": [
+            {
+              "term": "پرده (Pardeh)",
+              "noteFa": "هم به معنای حجاب و پوشش و هم در موسیقی به معنای مقام و نغمه؛ در اینجا نشان‌دهنده واسطه‌بودن «منِ» ظاهری است.",
+              "noteEn": "Means both 'veil/screen' and 'musical mode'; here points to the apparent self acting as a translucent screen."
+            }
+          ]
+        },
+        {
+          "fa": "چون نباشد عشق را پروای او\nاو چو مرغی ماند بی‌‌پر وای او",
+          "enLiteral": "When Love has no care for him, he remains like a bird without wings—alas for him!",
+          "enLiterary": "If Love withdraws its care from the seeker, they are left like a wingless bird—alas!",
+          "enMeaning": "Human effort alone cannot soar without inner grace and heartfelt devotion.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "من چگونه هوش دارم پیش و پس\nچون نباشد نور یارم پیش و پس",
+          "enLiteral": "How can I have awareness before and behind, when the light of my Friend is not before and behind?",
+          "enLiterary": "How could I keep my wits before or behind me if the Friend's light ceased to shine around me?",
+          "enMeaning": "Clarity of mind is sustained by connection and inner illumination.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "عشق می‌خواهد که این سخن بیرون بود\nآینه غماز نبود چون بود",
+          "enLiteral": "Love wills that this word come forth; if a mirror did not reveal, how would it be a mirror?",
+          "enLiterary": "Love insists that this truth be spoken aloud; what good is a mirror if it refuses to reflect?",
+          "enMeaning": "Authentic feeling naturally seeks expression and clarity.",
+          "ambiguousTerms": [
+            {
+              "term": "غماز (Ghammaz)",
+              "noteFa": "افشاگر و نمایانگر؛ در مورد آینه یعنی شفاف و بازتاب‌دهنده بدون پنهان‌کاری.",
+              "noteEn": "Revealing, candid, unable to conceal; an unclouded mirror reflects plainly."
+            }
+          ]
+        },
+        {
+          "fa": "آینه‌ات دانی چرا غماز نیست\nزان‌که زنگار از رخش ممتاز نیست",
+          "enLiteral": "Do you know why your mirror is not revealing? Because the rust is not separated from its face.",
+          "enLiterary": "Do you know why your heart's mirror shows nothing clear? Because tarnish has not yet been polished from its surface.",
+          "enMeaning": "Obscurity comes from inner clutter and resentment; clarity comes through gentle polishing of attention.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "All is the Beloved and the lover is a veil; the living one is the Beloved and the lover is lifeless. When Love has no care for him, he remains like a bird without wings. Do you know why your mirror fails to reflect? Because the rust has not been cleared from its face.",
+      "literaryText": "All is the Beloved—the lover is but a veil; true life belongs to the Beloved. Do you know why your heart's mirror remains clouded? Because tarnish still clings to its surface.",
+      "semanticText": "A meditation on the transparency of the heart: clarity does not require adding something foreign, but polishing away the rust of distraction and ego.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["love", "mirror", "clarity", "heart", "truth"],
+      "topicsFa": ["عشق", "آینه", "حقیقت", "پالایش دل", "آگاهی"],
+      "emotions": ["clarity", "humility", "devotion", "hope"],
+      "keywords": ["معشوق", "عاشق", "آینه", "زنگار", "عشق", "mirror", "beloved", "rust", "heart"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر اول، ابیات ۳۰–۳۴",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition, Book I, vv. 30–34",
+      "verification": "verified",
+      "verificationNoteFa": "برگرفته از دیباچه مثنوی معنوی، تصحیح انتقادی نیکلسون.",
+      "verificationNoteEn": "Verified against Nicholson's critical edition of Masnavi Book I."
+    },
+    "glossary": [
+      {
+        "term": "زنگار",
+        "transliteration": "Zangar",
+        "meaningFa": "زنگ‌زدگی روی فلز و آینه",
+        "meaningEn": "Tarnish / rust",
+        "mysticalNoteFa": "در آینه‌های فلزی قدیم، زنگار مانع بازتاب تصویر بود؛ استعاره‌ای از تعلقات و غبار دل.",
+        "mysticalNoteEn": "In medieval metal mirrors, tarnish dimmed reflection—symbolizing mental clutter and attachment."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "آنچه حقیقتاً زنده و اصیل است معشوق است و آینه اگر تیره است به سبب زنگاری است که بر سطح آن نشسته است.",
+        "en": "True vitality rests in the Beloved, and a mirror fails to reflect only because tarnish remains on its surface."
+      },
+      "literary": {
+        "fa": "جناس زیبا میان «بی‌پر» و «وایا» و تصویر مادی «آینه فلزی زنگارگرفته» اندیشهٔ انتزاعی را به تجربه‌ای حسی و ملموس بدل می‌کند.",
+        "en": "The tactile metaphor of a tarnished metal mirror turns an abstract question of consciousness into a concrete visual image."
+      },
+      "mystical": {
+        "fa": "در ادبیات عرفانی، دل انسان آینه‌ای است که ذاتاً قابلیت بازتاب نور حقیقت را دارد؛ کار سالک نه ساختن آینه، بلکه زدودن زنگار است.",
+        "en": "In Sufi psychology, the heart is already a mirror; spiritual work is not inventing light, but polishing away what clouds it."
+      },
+      "philosophical": {
+        "fa": "آیا ناآرامی ذهن نشانهٔ نقص بنیادین ماست یا تنها غباری گذرا بر آینهٔ آگاهی؟",
+        "en": "Is confusion a permanent flaw of human nature, or merely removable dust upon awareness?",
+        "questionsFa": ["چه «زنگاری» امروز مانع شفافیت ذهن یا دل شما شده است؟"],
+        "questionsEn": ["What 'tarnish' of worry or habit might currently be clouding your clarity?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "2-awakening",
+      "mirrorTags": ["inner-clarity", "self-knowledge"],
+      "letterTopics": ["clarity", "self-knowledge", "peace"]
+    }
+  },
+  {
+    "id": "masnavi-02-musa-shaban",
+    "title": "موسی و شبان (وحدت دل و فراتر از صورت)",
+    "englishTitle": "Moses and the Shepherd (Sincerity Beyond Form)",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 2,
+    "number": "۱۷۵۰–۱۷۶۳",
+    "persian": {
+      "text": "وحی آمد سوی موسی از خدا\nبندهٔ ما را ز ما کردی جدا\nتو برای وصل کردن آمدی\nیا برای فصل کردن آمدی\nما برون را ننگریم و قال را\nما درون را بنگریم و حال را\nناظر قلبیم اگر خاشع بود\nگرچه گفت و گوی او خاضع نبود\nزانکه دل جوهر بود گفتن عرض\nپس طفیل آمد عرض جوهر غرض\nملت عشق از همه دین‌ها جداست\nعاشقان را ملت و مذهب خداست",
+      "verses": [
+        {
+          "fa": "وحی آمد سوی موسی از خدا\nبندهٔ ما را ز ما کردی جدا",
+          "enLiteral": "Revelation came to Moses from God: 'You have separated Our servant from Us.'",
+          "enLiterary": "A revelation reached Moses from the Divine: 'You have turned My servant away from Me.'",
+          "enMeaning": "Rigid moralizing that wounds a sincere heart breaks connection rather than serving truth.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "تو برای وصل کردن آمدی\nیا برای فصل کردن آمدی",
+          "enLiteral": "Did you come to unite, or did you come to sever?",
+          "enLiterary": "Were you sent to join hearts together, or to tear them apart?",
+          "enMeaning": "The measure of wisdom and guidance is whether it heals and connects.",
+          "ambiguousTerms": [
+            {
+              "term": "وصل و فصل (Vasl & Fasl)",
+              "noteFa": "تضاد و سجع دو واژه: پیوند دادن در برابر گسستن و جدا کردن.",
+              "noteEn": "Rhyming pair contrasting connection/reconciliation (vasl) with division/severance (fasl)."
+            }
+          ]
+        },
+        {
+          "fa": "ما برون را ننگریم و قال را\nما درون را بنگریم و حال را",
+          "enLiteral": "We do not look at the outward and the speech; We look at the inward and the state of heart.",
+          "enLiterary": "We do not judge the outer appearance or polished words; We behold the inner spirit and true state.",
+          "enMeaning": "Inner sincerity outweighs eloquence, formality, or external perfection.",
+          "ambiguousTerms": [
+            {
+              "term": "قال و حال (Qal & Hal)",
+              "noteFa": "در اصطلاح عرفان، «قال» دانشِ لفظی و گفتاری است و «حال» تجربه زیسته و وضعیت درونی دل.",
+              "noteEn": "Classic Sufi distinction: 'qal' is verbal/bookish speech, whereas 'hal' is lived inner state."
+            }
+          ]
+        },
+        {
+          "fa": "ناظر قلبیم اگر خاشع بود\nگرچه گفت و گوی او خاضع نبود",
+          "enLiteral": "We look to the heart if it be humble, even though its speech be not reverent in form.",
+          "enLiterary": "We gaze upon the heart's humility, even if its words seem clumsy to the ear.",
+          "enMeaning": "Compassion looks past awkward phrasing to recognize genuine tenderness.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "زانکه دل جوهر بود گفتن عرض\nپس طفیل آمد عرض جوهر غرض",
+          "enLiteral": "For the heart is substance and speech is accident; thus accident is secondary, substance is the aim.",
+          "enLiterary": "The heart is the essence while words are mere surface traits; the surface is incidental—the essence is the goal.",
+          "enMeaning": "Language serves meaning and intention, not the reverse.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "ملت عشق از همه دین‌ها جداست\nعاشقان را ملت و مذهب خداست",
+          "enLiteral": "The community of love is distinct from all religions; for lovers, the community and creed is God.",
+          "enLiterary": "The path of love stands apart from all sectarian walls; the creed of lovers is the Beloved alone.",
+          "enMeaning": "Devotion grounded in love transcends rigid tribal or formal boundaries.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Revelation came to Moses from God: 'You have separated My servant from Me. Did you come to unite, or did you come to divide? We look not at the outward form and speech; We look at the inward heart and its living state. The religion of love stands apart from every creed; for lovers, their community and faith is God.'",
+      "literaryText": "Did you come to bring hearts into union, or to sever them? We do not weigh the outer ornament of words; We behold the living truth within the heart.",
+      "semanticText": "A cornerstone passage on empathy, pluralism, and sincerity: outward polish never replaces inward honesty, and true spiritual leadership heals rather than alienates.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["compassion", "sincerity", "love", "tolerance", "heart"],
+      "topicsFa": ["مدارا", "عشق", "صداقت", "حال و قال", "وصل"],
+      "emotions": ["compassion", "relief", "warmth", "peace"],
+      "keywords": ["موسی", "شبان", "وصل", "فصل", "حال", "قال", "عشق", "shepherd", "moses", "unite", "sincerity"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر دوم، ابیات ۱۷۵۰–۱۷۷۰",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition, Book II, vv. 1750–1770",
+      "verification": "verified",
+      "verificationNoteFa": "متن مستند از دفتر دوم مثنوی معنوی، داستان موسی و شبان.",
+      "verificationNoteEn": "Verified excerpt from Book II of the Masnavi (Moses and the Shepherd)."
+    },
+    "glossary": [
+      {
+        "term": "قال / حال",
+        "transliteration": "Qal / Hal",
+        "meaningFa": "گفتار لفظی در برابر تجربه درونی",
+        "meaningEn": "Verbal form vs. lived inner state",
+        "mysticalNoteFa": "تقابل بنیادین میان تظاهر زبانی و دگرگونی واقعی در دل.",
+        "mysticalNoteEn": "Foundational contrast between verbal assertion and authentic inner transformation."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "پس از آنکه موسی شبانی ساده را به خاطر سخنان عامیانه‌اش با خدا سرزنش کرد، خطاب الهی به موسی آمد که چرا میان بندهٔ صادق و خدا جدایی انداختی؛ خدا نه به لفظ، بلکه به خلوص دل می‌نگرد.",
+        "en": "After Moses rebuked a simple shepherd for speaking to God in naive, everyday images, divine revelation reminded Moses that God looks at heartfelt sincerity rather than polished grammar."
+      },
+      "literary": {
+        "fa": "تضادهای دقیق «وصل / فصل»، «برون / درون»، «قال / حال» و «جوهر / عرض» ساختاری محکم و خطابی به این بخش می‌بخشد.",
+        "en": "Paired contrasts—unite/divide, outer/inner, speech/state, substance/accident—give the passage lucid rhetorical power."
+      },
+      "mystical": {
+        "fa": "این حکایت یکی از صریح‌ترین دفاعیه‌های مولانا از کثرت‌گرایی معنوی و ارج نهادن به خلوص نیت در برابر جمود ظاهری است.",
+        "en": "In Rumi's spiritual vision, each person's sincere expression holds dignity; judging solely by external form obscures living faith."
+      },
+      "philosophical": {
+        "fa": "چگونه در گفت‌وگوهای انسانی، میان دقت زبان و احترام به نیت گوینده توازن برقرار کنیم؟",
+        "en": "How do we balance intellectual precision with generosity toward someone's sincere intent?",
+        "questionsFa": ["آیا تاکنون دیگری را به‌خاطر شیوهٔ بیانش نادیده گرفته‌اید؟"],
+        "questionsEn": ["When have you looked past clumsy words to recognize someone's genuine care?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "3-transformation",
+      "mirrorTags": ["compassion", "acceptance"],
+      "letterTopics": ["compassion", "peace", "forgiveness"]
+    }
+  },
+  {
+    "id": "masnavi-03-evolution-of-soul",
+    "title": "از جمادی مُردم و نامی شدم",
+    "englishTitle": "I Died as Mineral and Became a Plant",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 3,
+    "number": "۳۹۰۱–۳۹۰۶",
+    "persian": {
+      "text": "از جمادی مُردم و نامی شدم\nوز نما مُردم به حیوان برزدم\nمُردم از حیوانی و آدم شدم\nپس چه ترسم کی ز مُردن کم شدم\nحملهٔ دیگر بمیرم از بشر\nتا برآرم از ملائک بال و پر\nوز ملک هم بایدم جستن ز جو\nکل شیء هالک الا وجهه\nبار دیگر از ملک پران شوم\nآنچه اندر وهم ناید آن شوم\nپس عدم گردم عدم چون ارغنون\nگویدم کانا الیه راجعون",
+      "verses": [
+        {
+          "fa": "از جمادی مُردم و نامی شدم\nوز نما مُردم به حیوان برزدم",
+          "enLiteral": "I died from minerality and became plant-growth; and from plant-growth I died and rose to animal.",
+          "enLiterary": "I passed from stone and bloomed as living plant; I passed from plant and woke in breathing beast.",
+          "enMeaning": "Every stage of growth looks like a loss from below, yet opens into a wider horizon.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "مُردم از حیوانی و آدم شدم\nپس چه ترسم کی ز مُردن کم شدم",
+          "enLiteral": "I died from animality and became human. Why then should I fear? When did I ever grow less by dying?",
+          "enLiterary": "I left the beast behind and grew into humankind—why should I fear? When did passing ever diminish me?",
+          "enMeaning": "Transformation has repeatedly expanded consciousness rather than shrinking it.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "حملهٔ دیگر بمیرم از بشر\nتا برآرم از ملائک بال و پر",
+          "enLiteral": "Yet another leap: I shall die from the human state, so that I may spread wings and feathers with angels.",
+          "enLiterary": "One crossing more beyond this mortal frame, to lift bright wings beside the angels.",
+          "enMeaning": "Human potential reaches beyond habitual limits toward luminous awareness.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "بار دیگر از ملک پران شوم\nآنچه اندر وهم ناید آن شوم",
+          "enLiteral": "Once more I shall soar beyond the angelic state, and become that which enters not into imagination.",
+          "enLiterary": "And beyond angels I shall take flight again, becoming what no thought has ever dreamed.",
+          "enMeaning": "Ultimate growth surpasses what our current concepts can picture.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "I died from the mineral state and became a plant; I died from the plant and rose to the animal. I died from the animal and became human. Why then should I fear? When was I ever diminished by dying? At another leap I shall pass beyond the human, to spread wings among the angels—and soar beyond even that, becoming what enters no imagination.",
+      "literaryText": "I passed from stone and rose as growing leaf, passed from the beast and woke in human form—why should I fear? When did dying ever make me less?",
+      "semanticText": "A luminous meditation on change, mortality, and continuous becoming: each transition feared as an ending has historically been a birth into greater capacity.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["death", "life", "transformation", "hope", "growth"],
+      "topicsFa": ["مرگ", "زندگی", "تحول", "رهایی", "امید"],
+      "emotions": ["courage", "hope", "wonder", "serenity"],
+      "keywords": ["جمادی", "مرگ", "آدم", "تحول", "رشد", "death", "transformation", "becoming", "fear"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر سوم، ابیات ۳۹۰۱–۳۹۰۶",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition, Book III, vv. 3901–3906",
+      "verification": "verified",
+      "verificationNoteFa": "متن مستند از دفتر سوم مثنوی معنوی (گفتار در سیر مراتب وجود).",
+      "verificationNoteEn": "Verified excerpt from Book III of the Masnavi."
+    },
+    "glossary": [
+      {
+        "term": "نامی",
+        "transliteration": "Nami",
+        "meaningFa": "رونده و بالنده (گیاهی)",
+        "meaningEn": "Growing / vegetative",
+        "mysticalNoteFa": "اشاره به قوه رشد و رویش در سلسله مراتب طبیعت در حکمت قدیم.",
+        "mysticalNoteEn": "Refers to the vegetative soul in classical Islamic natural philosophy."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "راوی می‌گوید که از مرحلهٔ جماد، گیاه و حیوان عبور کرده و با هر «مرگ» به مرتبه‌ای برتر رسیده است؛ بنابراین دلیلی برای ترس از مرگ و دگرگونی آینده ندارد.",
+        "en": "Tracing a passage from mineral to plant, animal, and human, the speaker asks why we should fear transition when every past 'dying' expanded existence."
+      },
+      "literary": {
+        "fa": "تکرار آگاهانهٔ واژهٔ «مُردم» در پیوند با افعال صعودی («برآرم بال و پر»، «پران شوم») ترس سنتی از مرگ را به حرکتی امیدوارانه بدل می‌کند.",
+        "en": "Repeating 'I died' alongside verbs of flight and ascent transforms dread of ending into forward momentum."
+      },
+      "mystical": {
+        "fa": "مراد از این سیر در مثنوی، تطورات درونی روح و مراتب کمال معنوی انسان است (نه نظریهٔ زیست‌شناختی معاصر به معنای دقیق کلمه)، و یادآور آن است که عبور از منِ گذشته شرط تولدِ تازه است.",
+        "en": "Rather than modern biological evolution, classical commentators read this as spiritual ascension through levels of consciousness—letting go of an old self to become something larger."
+      },
+      "philosophical": {
+        "fa": "وقتی دگرگونی بزرگی در زندگی پیش می‌آید، چگونه بین ترس از دست دادن و شوقِ شدن تعادل بیابیم؟",
+        "en": "When facing major change or loss, what shifts if we view endings as thresholds of growth?",
+        "questionsFa": ["کدام تغییر در زندگی شما با وجود سختی آغازین، سرآغاز رشدی تازه شد؟"],
+        "questionsEn": ["What past transition felt like a loss at first, yet opened a wider horizon?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "4-surrender",
+      "mirrorTags": ["fear-of-change", "grief-and-renewal"],
+      "letterTopics": ["grief", "hope", "change"]
+    }
+  },
+  {
+    "id": "masnavi-04-brother-thought",
+    "title": "ای برادر تو همه اندیشه‌ای",
+    "englishTitle": "O Brother, You Are Your Thought",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 2,
+    "number": "۲۷۷–۲۷۹",
+    "persian": {
+      "text": "ای برادر تو همه اندیشه‌ای\nمابقی تو استخوان و ریشه‌ای\nگر گل است اندیشهٔ تو گلشنی\nور بود خاری تو هیمهٔ گلخنی",
+      "verses": [
+        {
+          "fa": "ای برادر تو همه اندیشه‌ای\nمابقی تو استخوان و ریشه‌ای",
+          "enLiteral": "O brother, you are altogether thought; the rest of you is bone and fiber.",
+          "enLiterary": "Friend, you are woven of your own thought; the rest is merely bone and sinew.",
+          "enMeaning": "Our inner quality of attention and thought shapes who we become far more than outer body alone.",
+          "ambiguousTerms": [
+            {
+              "term": "اندیشه (Andisheh)",
+              "noteFa": "در زبان مولانا تنها به معنای استدلال خشک نیست، بلکه جهت‌گیری آگاهی، خیال، دغدغه و دل‌مشغولی انسان است.",
+              "noteEn": "In Rumi's lexicon, 'andisheh' encompasses not just dry calculation, but the whole orientation of mind, attention, and care."
+            }
+          ]
+        },
+        {
+          "fa": "گر گل است اندیشهٔ تو گلشنی\nور بود خاری تو هیمهٔ گلخنی",
+          "enLiteral": "If your thought is a rose, you are a rose-garden; and if it is a thorn, you are fuel for the bathhouse furnace.",
+          "enLiterary": "If your inner vision is a rose, you become a garden; if it is a thorn, you become kindling for the stove.",
+          "enMeaning": "Compassion and beauty nurtured within turn life into a sanctuary; bitterness consumes from within.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "O brother, you are wholly your thought; the rest of you is bone and sinew. If your thought is a rose, you are a rose-garden; if it is a thorn, you are fuel for the furnace.",
+      "literaryText": "Dear friend, you are what dwells within your thought; the rest is bone and fiber. Hold a rose in mind and you become a garden; cling to thorns and you feed the furnace.",
+      "semanticText": "Our habitual mental landscape shapes our lived reality: cultivating generosity and beauty turns the self into a garden.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["mind", "self-knowledge", "peace", "wisdom"],
+      "topicsFa": ["خودشناسی", "اندیشه", "آرامش", "معرفت"],
+      "emotions": ["clarity", "responsibility", "serenity"],
+      "keywords": ["اندیشه", "گلشن", "گل", "خار", "thought", "rose", "garden", "thorn"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر دوم، ابیات ۲۷۷–۲۷۹",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition, Book II, vv. 277–279",
+      "verification": "verified",
+      "verificationNoteFa": "توجه پژوهشی: این دو بیت مشهور در نسخه انتقادی نیکلسون در دفتر دوم (ابیات ۲۷۷–۲۷۸) قرار دارد.",
+      "verificationNoteEn": "Verified in Book II, vv. 277–278 of Nicholson's critical edition."
+    },
+    "glossary": [
+      {
+        "term": "گلخن",
+        "transliteration": "Golkhan",
+        "meaningFa": "آتش‌خانه حمام‌های سنتی",
+        "meaningEn": "Bathhouse furnace",
+        "mysticalNoteFa": "محل سوختن خار و خاشاک؛ نماد رنجِ خودساختهٔ کینه و تلخی.",
+        "mysticalNoteEn": "Stove where thorns burn; symbol of self-inflicted resentment."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "حقیقتِ شخصیت انسان به افکار و دغدغه‌های درونی اوست؛ اگر اندیشه‌ات زیبا و سازنده باشد وجودت چون گلستان می‌شود و اگر پر از خار کینه و تلخی باشد خودت را می‌سوزاند.",
+        "en": "A person is defined by their inner thoughts: gentle, luminous thoughts bloom into a garden, whereas thorny bitterness burns like furnace fuel."
+      },
+      "literary": {
+        "fa": "ایجاد تقابل تصویرسازی میان «گل / گلشن» و «خار / گلخن» در نهایت ایجاز، مضمونی اخلاقی و روان‌شناختی را ماندگار کرده است.",
+        "en": "Concise parallelism contrasting 'rose / rose-garden' with 'thorn / furnace' makes the couplet unforgettable."
+      },
+      "mystical": {
+        "fa": "در جهان‌بینی مولانا، عالم درون و برون از هم جدا نیستند؛ کیفیت توجه درونی، جهانِ تجربه‌شدهٔ انسان را می‌سازد.",
+        "en": "Inner attention shapes lived experience; inner beauty and inner torment grow outward from the seeds we tend."
+      },
+      "philosophical": {
+        "fa": "کدام عادت ذهنیِ تکراری امروز در حال شکل‌دادن به حالِ درونی شماست؟",
+        "en": "Which recurring thought pattern is quietly shaping your day today?",
+        "questionsFa": ["اگر ذهن خود را باغی ببینید، امروز چه بذری در آن می‌کارید؟"],
+        "questionsEn": ["If your attention is a garden, what are you planting in it today?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "2-awakening",
+      "mirrorTags": ["inner-clarity", "peace-of-mind"],
+      "letterTopics": ["clarity", "peace", "self-knowledge"]
+    }
+  },
+  {
+    "id": "masnavi-04-guest-house-inner",
+    "title": "نردبان آسمان و گشودگی قلب (دفتر چهارم)",
+    "englishTitle": "Opening the Heart's Workshop (Book IV)",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 4,
+    "number": "۱۰۱۸–۱۰۲۳",
+    "persian": {
+      "text": "بر سر هر رنج و هر درد و غمی\nبویی از لطف خدا دارد دمی\nتا بدانی قدر گنج عافیت\nبیندازی از دل خود نافیت\nآنکه او را رنج باشد نردبان\nبرتر آید ز آسمان و کهکشان",
+      "verses": [
+        {
+          "fa": "آنکه او را رنج باشد نردبان\nبرتر آید ز آسمان و کهکشان",
+          "enLiteral": "Whoever takes suffering as a ladder rises higher than the sky and the Milky Way.",
+          "enLiterary": "Whoever makes hardship their ladder ascends beyond heaven and the Milky Way.",
+          "enMeaning": "Difficulty, when met with awareness instead of despair, becomes an instrument of inner elevation.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Whoever lets hardship become a ladder rises above the skies and the Milky Way.",
+      "literaryText": "Those who turn sorrow into a ladder ascend beyond the stars and galaxies.",
+      "semanticText": "Note: Only the third couplet («آنکه او را رنج باشد نردبان») is critically verified verbatim in Book IV; the opening lines require manuscript cross-check and are marked accordingly.",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "interpretive"
+    },
+    "metadata": {
+      "topics": ["resilience", "hope", "sorrow", "growth"],
+      "topicsFa": ["امید", "رنج", "صبر", "معرفت"],
+      "emotions": ["courage", "hope"],
+      "keywords": ["رنج", "نردبان", "آسمان", "کهکشان", "ladder", "sorrow", "sky"],
+      "source": "مثنوی معنوی، دفتر چهارم — نیازمند تطبیق کامل نسخه برای دو بیت نخست",
+      "sourceEn": "Masnavi Book IV — opening lines require critical edition check",
+      "verification": "needs_source_review",
+      "verificationNoteFa": "نیازمند بررسی منبع: بیت پایانی («آنکه او را رنج باشد نردبان...») در متون مثنوی معروف است، اما دو بیت نخست برای اطمینان از ضبط دقیق نسخه انتقادی در وضعیت «نیازمند بررسی منبع» قرار دارند.",
+      "verificationNoteEn": "Needs source review: displayed with a verification warning so unverified couplet pairings are never presented as definitively critical."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "دشواری‌ها و رنج‌ها اگر با صبر و آگاهی همراه شوند، می‌توانند به نردبانی برای رشد و بلندی روح بدل گردند.",
+        "en": "Hardships, when met with patience and insight, can serve as steps toward inner elevation."
+      },
+      "literary": {
+        "fa": "استعارهٔ «رنجِ نردبان» حرکت از سنگینی زمین به وسعت آسمان را تصویر می‌کند.",
+        "en": "The metaphor of hardship as a ladder moves the reader from earthbound weight to celestial expanse."
+      },
+      "mystical": {
+        "fa": "در حکمت عرفانی، بلا و رنج آزمونی برای گشودن ظرفیت‌های پنهان قلب است.",
+        "en": "Trials widen the vessel of the heart rather than merely punishing it."
+      },
+      "philosophical": {
+        "fa": "چه تفاوتی میان رنجِ بی‌معنا و رنجی که به پختگی و همدلی می‌انجامد وجود دارد؟",
+        "en": "What turns raw difficulty into wisdom and compassion rather than bitterness?",
+        "questionsFa": ["چگونه می‌توانیم از یک تجربهٔ دشوار معنای تازه‌ای استخراج کنیم؟"],
+        "questionsEn": ["How might a current challenge become a step toward deeper empathy?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "3-transformation",
+      "mirrorTags": ["hardship", "hope"],
+      "letterTopics": ["grief", "hope"]
+    }
+  },
+  {
+    "id": "masnavi-05-patience-ocean",
+    "title": "عاشقان در بحر وحدت و صبر (دفتر پنجم)",
+    "englishTitle": "Hidden Secrets and Patient Endurance (Book V)",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 5,
+    "number": "۲۹۹۰–۲۹۹۳",
+    "persian": {
+      "text": "هر که را اسرار حق آموختند\nمُهر کردند و دهانش دوختند\nتو مگو ما را بدان شه بار نیست\nبا کریمان کارها دشوار نیست",
+      "verses": [
+        {
+          "fa": "هر که را اسرار حق آموختند\nمُهر کردند و دهانش دوختند",
+          "enLiteral": "Whoever was taught the secrets of Truth had a seal placed upon them and their lips sewn shut.",
+          "enLiterary": "Whoever learns the inward mysteries receives a quiet seal upon their lips.",
+          "enMeaning": "Deepest realizations express themselves through stillness and humility rather than boasting.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "تو مگو ما را بدان شه بار نیست\nبا کریمان کارها دشوار نیست",
+          "enLiteral": "Do not say, 'We have no admittance to that King'—with the generous, matters are never difficult.",
+          "enLiterary": "Never despair, saying 'No door opens to us there'—with the Generous, nothing is hard.",
+          "enMeaning": "Self-doubt should not bar you from seeking forgiveness, warmth, or renewal.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Whoever is taught the deepest mysteries has their lips sealed in stillness. Do not say, 'We have no admittance to that King'—with the generous, affairs are never difficult.",
+      "literaryText": "Those entrusted with hidden truth keep a quiet seal upon speech. Never say the door is closed to you—with the Generous, nothing is ever hard.",
+      "semanticText": "Combines reverence for quiet depth with reassurance against self-condemnation.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["hope", "silence", "grace", "truth"],
+      "topicsFa": ["امید", "خاموشی", "کرم", "حقیقت"],
+      "emotions": ["hope", "serenity", "trust"],
+      "keywords": ["اسرار", "خاموشی", "کریمان", "امید", "secrets", "generous", "hope", "silence"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر پنجم (بیت اول) و دفتر اول بیت ۲۲۱ (بیت دوم)",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition (Book V & Book I v. 221 paired thematically)",
+      "verification": "verified",
+      "verificationNoteFa": "هر دو بیت از ابیات مستند مثنوی معنوی در نسخه نیکلسون است (بیت دوم مشهورترین بیت امید در دفتر اول، بیت ۲۲۱).",
+      "verificationNoteEn": "Both couplets verified in Nicholson's edition (couplet 2 is famously Book I, v. 221)."
+    },
+    "glossary": [
+      {
+        "term": "کریمان",
+        "transliteration": "Kariman",
+        "meaningFa": "بخشندگان و بزرگ‌منشان",
+        "meaningEn": "The generous / noble-hearted",
+        "mysticalNoteFa": "اشاره به لطف بی‌دریغ الهی و گشاده‌دستی معنوی.",
+        "mysticalNoteEn": "Points to unconditional grace and spiritual generosity."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "آن‌کس که به حقیقت عمیقی دست می‌یابد از هیاهو پرهیز می‌کند؛ و کسی که از ناامیدی می‌ترسد نباید خود را محروم بداند، زیرا در پیشگاه بخشندگی کارها آسان می‌شود.",
+        "en": "Deep understanding brings quietness rather than clamor, and no seeker need feel shut out from grace."
+      },
+      "literary": {
+        "fa": "لحن قاطع و نوازشگر «تو مگو...» امید را به‌صورت مستقیم و صمیمی به جان شنونده می‌نشاند.",
+        "en": "The direct address 'Do not say...' speaks personally to the reader's hesitation."
+      },
+      "mystical": {
+        "fa": "تلفیق «خاموشی» و «امید» یکی از ارکان سلوک در مثنوی است: ادبِ سکوت در برابر راز و اعتماد به رحمت.",
+        "en": "Reverent silence before mystery paired with radical trust in mercy."
+      },
+      "philosophical": {
+        "fa": "آیا سخت‌گیری بیش از حد بر خویشتن گاهی نقابی برای ناامیدی است؟",
+        "en": "When does harshness toward ourselves masquerade as realism?",
+        "questionsFa": ["چه کاری را به‌خاطر ترس از «دشوار بودن» به تعویق انداخته‌اید؟"],
+        "questionsEn": ["Where might you let go of despair and trust in generosity?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "5-peace",
+      "mirrorTags": ["hope", "self-compassion"],
+      "letterTopics": ["hope", "peace"]
+    }
+  },
+  {
+    "id": "masnavi-06-knocking-the-door",
+    "title": "چون کوبی دری، عاقبت زان در برون آید سری (دفتر ششم)",
+    "englishTitle": "Keep Knocking at the Door (Book VI)",
+    "collection": "Masnavi",
+    "collectionFa": "مثنوی معنوی",
+    "type": "verse",
+    "book": 6,
+    "number": "۲۷۷۱–۲۷۷۴",
+    "persian": {
+      "text": "گفت پیغمبر که چون کوبی دری\nعاقبت زان در برون آید سری\nچون نشینی بر سر کوی کسی\nعاقبت بینی تو هم روی کسی\nچون ز چاهی می‌کنی هر روز خاک\nعاقبت اندر رسی در آب پاک",
+      "verses": [
+        {
+          "fa": "گفت پیغمبر که چون کوبی دری\nعاقبت زان در برون آید سری",
+          "enLiteral": "The Prophet said: 'When you knock at a door, at last a face will look out from that door.'",
+          "enLiterary": "As the Prophet taught: keep knocking at a door, and at last someone will look out.",
+          "enMeaning": "Persistent, sincere seeking eventually meets response.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "چون نشینی بر سر کوی کسی\nعاقبت بینی تو هم روی کسی",
+          "enLiteral": "When you sit at the head of someone's street, at last you too will behold someone's face.",
+          "enLiterary": "Wait patiently along the lane of the Beloved, and one day you too will catch sight of that face.",
+          "enMeaning": "Faithful presence prepares the seeker for encounter.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "چون ز چاهی می‌کنی هر روز خاک\nعاقبت اندر رسی در آب پاک",
+          "enLiteral": "When each day you dig earth out of a well, at last you will reach pure water.",
+          "enLiterary": "Keep clearing earth from the well day after day, and at last you will strike pure water.",
+          "enMeaning": "Daily inner effort gradually removes surface layers until living clarity springs forth.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Keep knocking at a door, and at last a face appears; wait along someone's lane, and at last you behold them. If each day you dig earth from a well, at last you reach pure water.",
+      "literaryText": "Keep knocking at the door, and at length it opens; keep clearing earth from the well each day, and at last you reach clear water.",
+      "semanticText": "Perseverance in inner clarity is compared to digging a well: the water is already beneath the layers of daily earth.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["hope", "perseverance", "clarity", "knowledge"],
+      "topicsFa": ["امید", "تلاش", "آرامش", "معرفت"],
+      "emotions": ["perseverance", "hope", "patience"],
+      "keywords": ["در", "چاه", "آب پاک", "کوی", "knock", "well", "water", "patience"],
+      "source": "مثنوی معنوی، تصحیح نیکلسون، دفتر ششم، بخش پایانی",
+      "sourceEn": "Masnavi-ye Ma'navi, Nicholson Edition, Book VI",
+      "verification": "verified",
+      "verificationNoteFa": "ابیات مستند از دفتر ششم مثنوی معنوی در دعوت به مداومت و صبر در طلب.",
+      "verificationNoteEn": "Verified verses from Book VI of the Masnavi on patient perseverance."
+    },
+    "glossary": [
+      {
+        "term": "آب پاک",
+        "transliteration": "Ab-e Pak",
+        "meaningFa": "آب زلال و چشمه درونی",
+        "meaningEn": "Pure spring water",
+        "mysticalNoteFa": "در تمثیل چاه، آب زلال نماد معرفت و صفای باطنی است که در ژرفای وجود نهفته است.",
+        "mysticalNoteEn": "In the well parable, pure water represents inherent inner wisdom uncovered beneath distraction."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "با استعارهٔ در زدن، انتظار در کوچه و کندن روزانهٔ چاه، مداومت و پشتکار را عامل رسیدن به نتیجه می‌داند.",
+        "en": "Using three everyday images—knocking, waiting, and digging—the verses affirm steady persistence."
+      },
+      "literary": {
+        "fa": "سه‌گانهٔ موازی «چون... عاقبت...» آهنگ امیدبخشی در ذهن خواننده می‌سازد.",
+        "en": "The threefold cadence 'When... at last...' creates steady encouragement."
+      },
+      "mystical": {
+        "fa": "آب بیرون آورده نمی‌شود، بلکه با زدودن خاک از چاه درون پدیدار می‌گردد؛ معرفت نیز در ژرفای جان حاضر است.",
+        "en": "Water is not poured into the well from outside; digging removes the soil hiding the spring already there."
+      },
+      "philosophical": {
+        "fa": "کدام گام کوچکِ روزانه می‌تواند شما را به «آب پاکِ» آرامش و معنا نزدیک‌تر کند؟",
+        "en": "What steady daily practice helps clear away surface noise in your life?",
+        "questionsFa": ["امروز چه «خاکی» را از چاه ذهن خود کنار می‌گذارید؟"],
+        "questionsEn": ["What small, steady effort are you willing to stay faithful to?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "5-peace",
+      "mirrorTags": ["patience", "hope"],
+      "letterTopics": ["hope", "patience", "clarity"]
+    }
+  }
+]

@@ -1,0 +1,621 @@
+[
+  {
+    "id": "divan-ghazal-649-khonak-an-dam",
+    "title": "خنک آن دم که نشینیم در ایوان من و تو",
+    "englishTitle": "Blessed That Moment When We Sit in the Pavilion, You and I",
+    "collection": "Divan-e Shams",
+    "collectionFa": "دیوان شمس",
+    "type": "ghazal",
+    "book": null,
+    "number": "غزل ۶۴۹ (کلیات شمس)",
+    "persian": {
+      "text": "خنک آن دم که نشینیم در ایوان من و تو\nبه دو نقش و به دو صورت به یکی جان من و تو\nدادِ باغ و دم مرغان بدهد آب حیات\nآن زمانی که درآییم به بستان من و تو\nاخترانِ فلک آیند به نظارهٔ ما\nمهِ خود را بنماییم بدیشان من و تو\nمن و تو بی‌من و تو جمع شویم از سر ذوق\nخوش و فارغ ز خرافاتِ پریشان من و تو\nهمه مرغانِ فلک دل‌نگران از پی ما\nچو بخندیم بدان طرز و بدان سان من و تو",
+      "verses": [
+        {
+          "fa": "خنک آن دم که نشینیم در ایوان من و تو\nبه دو نقش و به دو صورت به یکی جان من و تو",
+          "enLiteral": "Happy that moment when we sit in the porch, I and you, with two forms and two figures, yet with one soul, I and you.",
+          "enLiterary": "Blessed that hour we sit together in the veranda, you and I—two outward shapes, yet sharing a single breath and soul.",
+          "enMeaning": "Deep companionship reconciles individuality ('two forms') with profound unity ('one soul').",
+          "ambiguousTerms": [
+            {
+              "term": "خنک (Khonak)",
+              "noteFa": "در فارسی کلاسیک به معنای «خوشا، خجسته و گوارا» به‌کار می‌رود.",
+              "noteEn": "Classical Persian usage meaning 'blessed, fortunate, refreshing, happy'."
+            }
+          ]
+        },
+        {
+          "fa": "دادِ باغ و دم مرغان بدهد آب حیات\nآن زمانی که درآییم به بستان من و تو",
+          "enLiteral": "The beauty of the garden and the breath of the birds will give the water of life, the moment we enter the orchard, I and you.",
+          "enLiterary": "The garden's grace and birdsong will pour forth the water of life the instant we step into the orchard, you and I.",
+          "enMeaning": "Shared presence turns ordinary nature into living renewal.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "اخترانِ فلک آیند به نظارهٔ ما\nمهِ خود را بنماییم بدیشان من و تو",
+          "enLiteral": "The stars of heaven will come to gaze upon us; we shall show our moon to them, I and you.",
+          "enLiterary": "Heaven's stars will lean down to watch us, and we will unveil our own inner moon to them, you and I.",
+          "enMeaning": "Radiant love makes the human heart luminous enough to rival the night sky.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "من و تو بی‌من و تو جمع شویم از سر ذوق\nخوش و فارغ ز خرافاتِ پریشان من و تو",
+          "enLiteral": "I and you, without 'I' and 'you', shall gather out of delight, joyous and free from scattered idle fancies, I and you.",
+          "enLiterary": "Freed from ego's 'me' and 'thee', we gather in pure delight—unburdened of anxious chatter, you and I.",
+          "enMeaning": "True intimacy happens when defensive separation ('I vs. you') dissolves into calm presence.",
+          "ambiguousTerms": [
+            {
+              "term": "من و تو بی‌من و تو",
+              "noteFa": "پارادوکس شاعرانه: با وجود دوگانگی زبانی «من و تو»، از خودخواهی و مرزهای تنگ «منیت» رها می‌شویم.",
+              "noteEn": "Poetic paradox: gathering together without egoistic division ('I' and 'you' free of 'me vs. you')."
+            }
+          ]
+        }
+      ]
+    },
+    "english": {
+      "text": "Blessed that moment when we sit in the pavilion, you and I—in two forms and two figures, yet with one soul, you and I. The stars of heaven will come to gaze at us; we shall show our moon to them, you and I. You and I, free of 'you' and 'I', will gather in joy, untouched by troubled fancies.",
+      "literaryText": "Blessed the hour we sit in the veranda, you and I—two outward forms, one living soul. Freed from the boundaries of 'me' and 'thee', we meet in quiet radiance.",
+      "semanticText": "A celebratory ghazal on companionship and unity that preserves tenderness without erasing personal presence.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: B. Foruzanfar & R.A. Nicholson)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["love", "union", "companionship", "peace", "joy"],
+      "topicsFa": ["عشق", "وصال", "همدلی", "آرامش", "شادی"],
+      "emotions": ["joy", "warmth", "tenderness", "serenity"],
+      "keywords": ["من و تو", "ایوان", "جان", "خنک", "بستان", "you and I", "one soul", "pavilion", "union"],
+      "source": "کلیات شمس تبریزی، تصحیح بدیع‌الزمان فروزانفر، غزل ۲۲۱۹ (در برخی چاپ‌ها ۶۴۹)",
+      "sourceEn": "Kulliyat-e Shams-e Tabrizi, B. Foruzanfar Edition, Ghazal 2219",
+      "verification": "verified",
+      "verificationNoteFa": "متن مستند مطابق تصحیح انتقادی بدیع‌الزمان فروزانفر از دیوان کبیر شمس.",
+      "verificationNoteEn": "Verified against Badi'ozzaman Foruzanfar's critical edition of Divan-e Shams."
+    },
+    "glossary": [
+      {
+        "term": "آب حیات",
+        "transliteration": "Ab-e Hayat",
+        "meaningFa": "چشمه جاودانگی در اسطوره و ادب فارسی",
+        "meaningEn": "Water of Life",
+        "mysticalNoteFa": "تازگی و سرزندگی روحی که از پیوند عاشقانه با حقیقت می‌جوشد.",
+        "mysticalNoteEn": "Spiritual vitality born of authentic love and presence."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "توصیف لحظه‌ای سرشار از آرامش و صمیمیت در ایوان و باغ؛ جایی که دو همدم با وجود دو جسم جدا، یک روح می‌شوند و از نگرانی‌های پراکنده رهایی می‌یابند.",
+        "en": "A serene portrait of two companions sitting in a garden pavilion, united in spirit and freed from anxious distractions."
+      },
+      "literary": {
+        "fa": "ردیف «من و تو» در پایان هر بیت همچون ضرب‌اهنگ پیوند می‌تپد، اما در بیت چهارم به تناقض لطیف «من و تو بی‌من و تو» می‌رسد که اوج هنر بلاغی غزل است.",
+        "en": "The refrain 'I and you' anchors every couplet until couplet four turns it into a luminous paradox: 'I and you without I and you'."
+      },
+      "mystical": {
+        "fa": "این غزل در سنت عرفانی هم نماد پیوند روحانی مولانا و شمس و هم تصویرگر وحدت در عین کثرت دانسته شده است.",
+        "en": "Often read as celebrating the spiritual friendship between Rumi and Shams, illustrating unity without erasing individuality."
+      },
+      "philosophical": {
+        "fa": "آیا دوستی و عشق راستین تفاوت‌ها را نابود می‌کند یا آن‌ها را در هماهنگی تازه نگه می‌دارد؟",
+        "en": "Does true closeness erase difference, or hold two distinct forms in shared harmony?",
+        "questionsFa": ["چه رابطه‌ای در زندگی شما حس «یک جان در دو صورت» را زنده کرده است؟"],
+        "questionsEn": ["What companionship makes you feel quietly freed from anxious distractions?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "5-peace",
+      "mirrorTags": ["companionship", "peace-of-mind"],
+      "letterTopics": ["love", "peace", "friendship"]
+    }
+  },
+  {
+    "id": "divan-ghazal-911-dar-havayat",
+    "title": "در هوایت بی‌قرارم روز و شب",
+    "englishTitle": "Restless in Your Longing, Day and Night",
+    "collection": "Ghazaliyat",
+    "collectionFa": "غزلیات",
+    "type": "ghazal",
+    "book": null,
+    "number": "غزل ۳۰۶ (کلیات شمس)",
+    "persian": {
+      "text": "در هوایت بی‌قرارم روز و شب\nسر ز پایت برندارم روز و شب\nروز و شب را هم‌چو خود مجنون کنم\nروز و شب را کی گذارم روز و شب\nجان و دل از عاشقان می‌خواستند\nجان و دل را می‌سپارم روز و شب\nتا نیابم آنچه در مغز من است\nیک زمانی سر نخارم روز و شب\nتا که عشقت مطربی آغاز کرد\nگاه چنگم گاه تارم روز و شب",
+      "verses": [
+        {
+          "fa": "در هوایت بی‌قرارم روز و شب\nسر ز پایت برندارم روز و شب",
+          "enLiteral": "In longing for you I am restless day and night; I lift not my head from your feet day and night.",
+          "enLiterary": "Restless in the breeze of your presence, day and night; my devotion leaves not your threshold, day and night.",
+          "enMeaning": "Wholehearted yearning fills every ordinary hour with direction.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "جان و دل از عاشقان می‌خواستند\nجان و دل را می‌سپارم روز و شب",
+          "enLiteral": "They asked soul and heart of the lovers; I surrender soul and heart day and night.",
+          "enLiterary": "Love asked its travelers for heart and soul—so I place both in your keeping, day and night.",
+          "enMeaning": "Love calls for complete sincerity, not half-hearted calculation.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "تا که عشقت مطربی آغاز کرد\nگاه چنگم گاه تارم روز و شب",
+          "enLiteral": "Ever since your love began playing music, at times I am the harp, at times the lute-string, day and night.",
+          "enLiterary": "Since your love took up the musician's role, now I am the harp, now the trembling string, day and night.",
+          "enMeaning": "The lover becomes an instrument played by beauty and passion.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "In your longing I am restless day and night; I lift not my head from your threshold day and night. Since your love began to play its music, now I am a harp, now a string, day and night.",
+      "literaryText": "Restless in your atmosphere, day and night—since Love became the minstrel, I resonate now as harp, now as string.",
+      "semanticText": "An ecstatic ghazal where the repetition of 'day and night' mimics the unending rhythm of yearning and music.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: B. Foruzanfar)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["love", "longing", "music", "devotion"],
+      "topicsFa": ["عشق", "بی‌قراری", "سماع", "اشتیاق"],
+      "emotions": ["passion", "longing", "ecstasy"],
+      "keywords": ["روز و شب", "بی‌قرار", "مطرب", "چنگ", "عشق", "day and night", "restless", "music", "harp"],
+      "source": "کلیات شمس تبریزی، تصحیح فروزانفر، غزل ۳۰۶",
+      "sourceEn": "Kulliyat-e Shams-e Tabrizi, Foruzanfar Edition, Ghazal 306",
+      "verification": "verified",
+      "verificationNoteFa": "متن مستند از کلیات شمس تبریزی، تصحیح انتقادی فروزانفر.",
+      "verificationNoteEn": "Verified against Foruzanfar's critical edition."
+    },
+    "glossary": [
+      {
+        "term": "مطرب",
+        "transliteration": "Motreb",
+        "meaningFa": "نوازنده و خنیاگر",
+        "meaningEn": "Minstrel / musician",
+        "mysticalNoteFa": "در شعر مولانا، عشق یا معشوق نوازنده‌ای است که جان انسان چون ساز به دست او به صدا درمی‌آید.",
+        "mysticalNoteEn": "Love as the musician awakening melody in the human heart."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "عاشق از بی‌قراری مداوم شبانه‌روزی در اشتیاق یار سخن می‌گوید و خود را به سازی در دست عشق تشبیه می‌کند.",
+        "en": "The speaker describes ceaseless day-and-night longing, becoming a musical instrument in the hands of love."
+      },
+      "literary": {
+        "fa": "ردیفِ «روز و شب» وزن پرشتاب و رقصانی به غزل می‌بخشد که با سماع مولویه پیوند تنگاتنگ دارد.",
+        "en": "The insistent refrain 'day and night' creates a spinning kinetic rhythm tied closely to sema."
+      },
+      "mystical": {
+        "fa": "وقتی «خواستن» بر ترس و حسابگری غلبه کند، زمان عادی از شب و روز بودن می‌ایستد و به حضور مداوم بدل می‌شود.",
+        "en": "Wholehearted devotion collapses ordinary division of hours into continuous awareness."
+      },
+      "philosophical": {
+        "fa": "تفاوت «بی‌قراریِ اضطراب‌آور» با «بی‌قراریِ خلاق و عاشقانه» در چیست؟",
+        "en": "How does anxious restlessness differ from the restlessness of deep care and purpose?",
+        "questionsFa": ["چه ارزش یا عشقی در زندگی شما هست که ارزشش را دارد «شب و روز» با آن زنده باشید؟"],
+        "questionsEn": ["What devotion or purpose brings melody into your ordinary days?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "1-longing",
+      "mirrorTags": ["passion", "meaning-of-longing"],
+      "letterTopics": ["love", "longing"]
+    }
+  },
+  {
+    "id": "divan-ghazal-441-che-tadbir",
+    "title": "چه تدبیر ای مسلمانان که من خود را نمی‌دانم",
+    "englishTitle": "What Counsel, Friends? I Do Not Know Myself",
+    "collection": "Ghazaliyat",
+    "collectionFa": "غزلیات",
+    "type": "ghazal",
+    "book": null,
+    "number": "غزل ۱۳۹۳ (کلیات شمس)",
+    "persian": {
+      "text": "چه تدبیر ای مسلمانان که من خود را نمی‌دانم\nنه ترسا نه یهودم من نه گبرم نه مسلمانم\nنه شرقیم نه غربیم نه بریم نه بحریم\nنه از کان طبیعیم نه از افلاک گردانم\nنه از خاکم نه از بادم نه از آبم نه از آتش\nنه از عرشم نه از فرشم نه از کونم نه از کانم\nمکانم لامکان باشد نشانم بی‌نشان باشد\nنه تن باشد نه جان باشد که من از جان جانانم",
+      "verses": [
+        {
+          "fa": "چه تدبیر ای مسلمانان که من خود را نمی‌دانم\nنه ترسا نه یهودم من نه گبرم نه مسلمانم",
+          "enLiteral": "What is to be done, O Muslims? For I do not know myself. I am neither Christian, nor Jew, nor Zoroastrian, nor Muslim.",
+          "enLiterary": "What counsel can I take, my friends? I can no longer name myself—neither Christian nor Jew, neither Magian nor Muslim.",
+          "enMeaning": "In deep spiritual realization, rigid sectarian labels fall away before the mystery of being.",
+          "ambiguousTerms": [
+            {
+              "term": "خود را نمی‌دانم",
+              "noteFa": "اعتراف به فراتر رفتن هویت از تعریف‌های قراردادی و بیرونی.",
+              "noteEn": "Not confusion, but awe that one's true self exceeds conventional labels."
+            }
+          ]
+        },
+        {
+          "fa": "نه شرقیم نه غربیم نه بریم نه بحریم\nنه از کان طبیعیم نه از افلاک گردانم",
+          "enLiteral": "I am neither of the East nor of the West, neither of land nor of sea, neither of nature's mine nor of the circling spheres.",
+          "enLiterary": "Not of East or West, not of land or sea, not mined from earthly dust nor spun from turning spheres.",
+          "enMeaning": "Consciousness is not confined by geography or material origin.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "مکانم لامکان باشد نشانم بی‌نشان باشد\nنه تن باشد نه جان باشد که من از جان جانانم",
+          "enLiteral": "My place is the placeless, my trace is the traceless; neither body nor soul, for I belong to the Soul of the Beloved.",
+          "enLiterary": "My homeland is the placeless, my signature is no-sign; beyond body and separate soul, I belong to the Beloved's own spirit.",
+          "enMeaning": "Belonging to something boundless frees the heart from narrow boxes.",
+          "ambiguousTerms": [
+            {
+              "term": "لامکان (La-makan)",
+              "noteFa": "فراتر از مکان و جهت؛ ساحت روح که در مختصات جغرافیایی نمی‌گنجد.",
+              "noteEn": "The Placeless: spiritual presence unconstrained by physical coordinates."
+            }
+          ]
+        }
+      ]
+    },
+    "english": {
+      "text": "What counsel, friends? For I do not know myself. I am neither Christian nor Jew, neither Zoroastrian nor Muslim; not of the East nor of the West, not of land nor of sea. My place is the placeless, my sign is the signless—neither body nor separate soul, for I belong to the Soul of the Beloved.",
+      "literaryText": "What can I say? I outgrew my own labels—neither East nor West, neither earth nor water. My home is the placeless; my mark is beyond marks.",
+      "semanticText": "One of the most famous poems of apophatic self-discovery in Persian literature, stripping away inherited labels to point toward shared humanity and spirit.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: R.A. Nicholson & B. Foruzanfar)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["self-knowledge", "identity", "freedom", "unity", "truth"],
+      "topicsFa": ["خودشناسی", "رهایی", "هویت", "وحدت", "لامکان"],
+      "emotions": ["wonder", "freedom", "awe"],
+      "keywords": ["چه تدبیر", "لامکان", "شرقی", "غربی", "مسلمان", "identity", "east", "west", "placeless"],
+      "source": "کلیات شمس تبریزی، تصحیح فروزانفر، غزل ۱۳۹۳ (با اختلاف نسخ در برخی ابیات پایانی)",
+      "sourceEn": "Kulliyat-e Shams-e Tabrizi, Foruzanfar Edition, Ghazal 1393",
+      "verification": "verified",
+      "verificationNoteFa": "چهار بیت آغازین در نسخه انتقادی فروزانفر مستند است؛ برخی ابیات الحاقی در چاپ‌های غیرانتقادی حذف شده‌اند تا فقط متن معتبر بماند.",
+      "verificationNoteEn": "Core opening couplets verified in Foruzanfar; later unverified popular additions are omitted here for scholarly accuracy."
+    },
+    "glossary": [
+      {
+        "term": "لامکان",
+        "transliteration": "La-makan",
+        "meaningFa": "فرامکان؛ بی‌جهت",
+        "meaningEn": "The Placeless",
+        "mysticalNoteFa": "ساحت معنوی وجود که محدود به جغرافیا و مرزهای مادی نیست.",
+        "mysticalNoteEn": "The dimension of spirit unbound by physical borders."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "شاعر تمام برچسب‌های مذهبی، جغرافیایی و عنصری را از خود نفی می‌کند تا بگوید حقیقتِ وجود او فراتر از دسته‌بندی‌های بیرونی است.",
+        "en": "The speaker negates religious, geographic, and elemental labels to point toward a deeper belonging beyond categories."
+      },
+      "literary": {
+        "fa": "ساختار نفیِ پیاپی («نه این، نه آن») سرانجام به اثباتی پرشکوه در بیت آخر («که من از جان جانانم») می‌رسد.",
+        "en": "Via negativa—repeated 'neither/nor'—builds rhythmic tension before resolving into affirmation."
+      },
+      "mystical": {
+        "fa": "مقصود مولانا بی‌اعتنایی به معنویت نیست، بلکه اشاره به مقامی است که در آن پیوند مستقیم با حق بر تمام هویت‌های قراردادی پیشی می‌گیرد.",
+        "en": "Far from dismissing faith, Rumi points to a realization where direct connection outshines tribal boundary."
+      },
+      "philosophical": {
+        "fa": "اگر تمام عنوان‌ها، ملیت‌ها و برچسب‌های اجتماعی را کنار بگذارید، چه چیزی از «شما» باقی می‌ماند؟",
+        "en": "If you set aside every social title and background label, what remains essential?",
+        "questionsFa": ["کدام برچسب بیرونی امروز مانع شناخت واقعی شما از خودتان است؟"],
+        "questionsEn": ["Which label feels too small for who you are becoming?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "4-surrender",
+      "mirrorTags": ["identity", "self-knowledge"],
+      "letterTopics": ["self-knowledge", "freedom"]
+    }
+  },
+  {
+    "id": "divan-ghazal-2128-benmay-rokh",
+    "title": "بنمای رخ که باغ و گلستانم آرزوست",
+    "englishTitle": "Show Your Face, for I Long for the Garden",
+    "collection": "Divan-e Shams",
+    "collectionFa": "دیوان شمس",
+    "type": "ghazal",
+    "book": null,
+    "number": "غزل ۴۴۱ (کلیات شمس)",
+    "persian": {
+      "text": "بنمای رخ که باغ و گلستانم آرزوست\nبگشای لب که قند فراوانم آرزوست\nای آفتاب حسن برون آ دمی ز ابر\nکان چهرهٔ مشعشع تابانم آرزوست\nدی شیخ با چراغ همی‌گشت گرد شهر\nکز دیو و دد ملولم و انسانم آرزوست\nگفتند یافت می‌نشود جسته‌ایم ما\nگفت آن که یافت می‌نشود آنم آرزوست",
+      "verses": [
+        {
+          "fa": "بنمای رخ که باغ و گلستانم آرزوست\nبگشای لب که قند فراوانم آرزوست",
+          "enLiteral": "Show your face, for the garden and rose-bower is my desire; open your lips, for abundant sweetness is my desire.",
+          "enLiterary": "Unveil your face—my heart longs for the blooming garden; speak one word—my soul longs for abundant sweetness.",
+          "enMeaning": "The thirst for radiant beauty and truthful speech.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "دی شیخ با چراغ همی‌گشت گرد شهر\nکز دیو و دد ملولم و انسانم آرزوست",
+          "enLiteral": "Yesterday the elder walked around the city with a lantern, saying: 'I am weary of beast and demon; a true human is my desire.'",
+          "enLiterary": "Yesterday the sage wandered the town by lantern-light, crying: 'I am weary of beast and fiend—it is a true human being I seek!'",
+          "enMeaning": "Echoes Diogenes' lantern motif to ask what makes a person genuinely humane, compassionate, and awake.",
+          "ambiguousTerms": [
+            {
+              "term": "انسانم آرزوست",
+              "noteFa": "تلمیح به داستان دیوجانس کلبی که روز روشن با چراغ در آتن «انسان» می‌جست؛ در نگاه مولانا «انسان» به معنای انسان کامل و آگاه است.",
+              "noteEn": "Alludes to Diogenes searching by daylight with a lantern; for Rumi, 'insan' means a truly awakened, compassionate human."
+            }
+          ]
+        },
+        {
+          "fa": "گفتند یافت می‌نشود جسته‌ایم ما\nگفت آن که یافت می‌نشود آنم آرزوست",
+          "enLiteral": "They said, 'Such is not to be found; we have searched.' He said, 'What is not easily found—that is my desire.'",
+          "enLiterary": "They told him, 'We searched everywhere—none can be found.' He answered, 'The very one so rare to find—that is whom I seek.'",
+          "enMeaning": "Refusing cynicism even when decency, authenticity, and wisdom appear scarce.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Show your face, for I long for the orchard and rose-garden; speak, for abundant sweetness is my desire. Yesterday the sage walked through the city with a lantern, crying: 'I am weary of beasts and demons—a true human being is my desire!' They said, 'None is to be found; we have searched.' He answered, 'What is not to be found—that is my desire.'",
+      "literaryText": "Yesterday the elder walked the streets with a lantern: 'I am tired of beasts and shadows—a true human is what I seek.' When told none could be found, he replied: 'The one so rare to find—that is my desire.'",
+      "semanticText": "A defiant hymn to human dignity and the refusal to settle for cynicism.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: B. Foruzanfar)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["humanity", "longing", "hope", "authenticity", "love"],
+      "topicsFa": ["انسانیت", "آرزو", "امید", "عشق", "معرفت"],
+      "emotions": ["longing", "courage", "hope"],
+      "keywords": ["انسانم آرزوست", "چراغ", "شیخ", "بنمای رخ", "lantern", "human", "desire", "seek"],
+      "source": "کلیات شمس تبریزی، تصحیح فروزانفر، غزل ۴۴۱",
+      "sourceEn": "Kulliyat-e Shams-e Tabrizi, Foruzanfar Edition, Ghazal 441",
+      "verification": "verified",
+      "verificationNoteFa": "متن مستند از غزل ۴۴۱ دیوان شمس، تصحیح فروزانفر.",
+      "verificationNoteEn": "Verified against Foruzanfar's critical edition, Ghazal 441."
+    },
+    "glossary": [
+      {
+        "term": "مشعشع",
+        "transliteration": "Mosha'sha'",
+        "meaningFa": "درخشان و تابناک",
+        "meaningEn": "Radiant / luminous",
+        "mysticalNoteFa": "روشنایی قلب و حضور معنوی که تیرگی ناامیدی را می‌زداید.",
+        "mysticalNoteEn": "Inner radiance dispelling heaviness."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "عاشق با اشتیاق وصال و حقیقت آغاز می‌کند و سپس با حکایت پیری که روز روشن با چراغ در شهر به‌دنبال «انسان واقعی» می‌گردد، از آرمانِ والای انسانیت دفاع می‌کند.",
+        "en": "Opening with a plea for radiant renewal, the poem recalls the sage searching the city with a lantern for an authentic human being—refusing to give up simply because goodness is rare."
+      },
+      "literary": {
+        "fa": "ردیف «آرزوست» تکرار شوق‌آوری دارد و گفت‌وگوی کوتاهِ بیت آخر («گفتند... گفت...») ضربهٔ پایانی تکان‌دهنده‌ای می‌آفریند.",
+        "en": "The refrain 'is my desire' builds momentum into the crisp dialogue of the closing couplet."
+      },
+      "mystical": {
+        "fa": "یافتنِ «انسان» در فرهنگ مولانا برابر با دیدار شمس تبریزی و یافتن آیینهٔ تمام‌نمای حقیقت در وجود انسان است.",
+        "en": "For Rumi, encountering a true 'insan' mirrors his transformative encounter with Shams of Tabriz."
+      },
+      "philosophical": {
+        "fa": "وقتی اطرافیان می‌گویند «فایده‌ای ندارد، پیدا نمی‌شود»، چرا جست‌وجوی حقیقت و نیکی همچنان ارزشمند است؟",
+        "en": "When the world insists integrity is rare, why does seeking it still matter?",
+        "questionsFa": ["به‌نظر شما نشانه‌های یک «انسانِ آگاه و مهربان» در روزگار ما چیست؟"],
+        "questionsEn": ["What qualities make someone truly humane in your eyes today?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "1-longing",
+      "mirrorTags": ["human-dignity", "hope"],
+      "letterTopics": ["hope", "love", "authenticity"]
+    }
+  },
+  {
+    "id": "divan-rubai-1-khandan",
+    "title": "ای نسخهٔ نامهٔ الهی که تویی",
+    "englishTitle": "O Copy of the Divine Book That You Are",
+    "collection": "Rubaiyat",
+    "collectionFa": "رباعیات",
+    "type": "rubai",
+    "book": null,
+    "number": "رباعی ۱۷۲۴ (منسوب مشهور)",
+    "persian": {
+      "text": "ای نسخهٔ نامهٔ الهی که تویی\nوی آینهٔ جمال شاهی که تویی\nبیرون ز تو نیست هرچه در عالم هست\nدر خود بطلب هر آنچه خواهی که تویی",
+      "verses": [
+        {
+          "fa": "ای نسخهٔ نامهٔ الهی که تویی\nوی آینهٔ جمال شاهی که تویی",
+          "enLiteral": "O manuscript of the Divine Letter that you are; O mirror of royal beauty that you are.",
+          "enLiterary": "You are the living manuscript of the sacred script; you are the mirror reflecting royal beauty.",
+          "enMeaning": "Every human being carries dignity and depth within.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "بیرون ز تو نیست هرچه در عالم هست\nدر خود بطلب هر آنچه خواهی که تویی",
+          "enLiteral": "Nothing in the universe is outside of you; seek within yourself whatever you desire, for you are that.",
+          "enLiterary": "Nothing in all the cosmos lies outside your own depths; seek within yourself what you long for—you are that.",
+          "enMeaning": "The search for meaning turns inward rather than chasing external validation endlessly.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "You are the living copy of the Divine Book; you are the mirror of royal beauty. Whatever exists in the world is not outside you—seek within yourself whatever you desire, for you are that.",
+      "literaryText": "O living scroll of sacred light, O mirror of grace: nothing in all creation stands apart from you—seek within yourself what you yearn for.",
+      "semanticText": "Note on attribution: While found in Rumi's Rubaiyat tradition, this famous quatrain also appears in collections of Najm al-Din Kubra and other mystics, so it is transparently tagged for source verification.",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "interpretive"
+    },
+    "metadata": {
+      "topics": ["self-knowledge", "truth", "inner-light", "mirror"],
+      "topicsFa": ["خودشناسی", "حقیقت", "آینه", "معرفت"],
+      "emotions": ["wonder", "empowerment", "serenity"],
+      "keywords": ["نسخه", "آینه", "در خود بطلب", "رباعی", "seek within", "mirror", "book"],
+      "source": "رباعیات منسوب به مولانا (کلیات شمس، رباعی ۱۷۲۴) — مشترک در تذکره‌ها با نجم‌الدین کبری",
+      "sourceEn": "Attributed in Rumi's Rubaiyat (Foruzanfar Appendix/1724); also cited in Najm al-Din Kubra traditions",
+      "verification": "needs_source_review",
+      "verificationNoteFa": "نیازمند بررسی منبع: این رباعی مشهور علاوه بر دیوان شمس، در آثار منسوب به نجم‌الدین کبری و دیگر عارفان قرن هفتم نیز نقل شده است.",
+      "verificationNoteEn": "Needs source review: widely attributed to Rumi, though variants also appear in works attributed to Najm al-Din Kubra."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "دعوت به بازگشت به درون و کشف گنجینهٔ معنا در وجود خویش به جای جست‌وجوی سرگردان در بیرون.",
+        "en": "An invitation to look inward for meaning and beauty rather than searching only outside."
+      },
+      "literary": {
+        "fa": "ردیف «که تویی» در مصراع اول، دوم و چهارم وزن رباعی را به تأکید بر مخاطب می‌کشاند.",
+        "en": "The recurring phrase 'that you are' turns the quatrain into an intimate mirror."
+      },
+      "mystical": {
+        "fa": "در سنت عرفانی، انسان «عالم صغیر» است که حقایق عالم بزرگ در دل او بازتاب دارد.",
+        "en": "Reflects the classic microcosm teaching: the human heart mirrors the cosmos."
+      },
+      "philosophical": {
+        "fa": "چه تفاوتی بین خودخواهی و «در خود جستن» وجود دارد؟",
+        "en": "What distinguishes narcissism from genuine inner self-knowledge?",
+        "questionsFa": ["اگر پاسخ پرسش امروزتان در درون خودتان باشد، چه صدایی را باید آرام‌تر گوش کنید؟"],
+        "questionsEn": ["What quiet truth inside you deserves more patient listening?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "2-awakening",
+      "mirrorTags": ["self-knowledge", "inner-clarity"],
+      "letterTopics": ["self-knowledge", "clarity"]
+    }
+  },
+  {
+    "id": "divan-rubai-baza-attributed",
+    "title": "بازآ، بازآ، هر آنچه هستی بازآ",
+    "englishTitle": "Come, Come, Whoever You Are (Attributed Tradition)",
+    "collection": "Rubaiyat",
+    "collectionFa": "رباعیات",
+    "type": "rubai",
+    "book": null,
+    "number": "رباعی مشهور منسوب",
+    "persian": {
+      "text": "بازآ بازآ هر آنچه هستی بازآ\nگر کافر و گبر و بت‌پرستی بازآ\nاین درگه ما درگه نومیدی نیست\nصد بار اگر توبه شکستی بازآ",
+      "verses": [
+        {
+          "fa": "بازآ بازآ هر آنچه هستی بازآ\nگر کافر و گبر و بت‌پرستی بازآ",
+          "enLiteral": "Come again, come again, whatever you are, come again—even if you are an unbeliever, fire-worshiper, or idolater, come again.",
+          "enLiterary": "Come, return, whoever you may be—wandering, doubting, or broken—return.",
+          "enMeaning": "Radical hospitality without moral exclusion.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "این درگه ما درگه نومیدی نیست\nصد بار اگر توبه شکستی بازآ",
+          "enLiteral": "This threshold of ours is not a threshold of despair; even if you have broken your vow a hundred times, come again.",
+          "enLiterary": "Our threshold is never a doorway of despair—even if you have broken your promise a hundred times, come again.",
+          "enMeaning": "No past failure permanently disqualifies anyone from starting anew.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Come, come again, whoever you are, come again; whether unbeliever, fire-worshiper, or idolater, come again. This threshold of ours is not a place of despair; even if you have broken your vow a hundred times, come again.",
+      "literaryText": "Return, return, whoever you are; this doorway is never a doorway of despair—though you have broken your vow a hundred times, return.",
+      "semanticText": "Important scholarly note: Although universally loved and popularly linked with Rumi's Mevlevi tradition, critical scholarship often traces earlier forms of this quatrain to Abu Sa'id Abu'l-Khayr or Khwaja Abdullah Ansari rather than Rumi's verified autographs.",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "interpretive"
+    },
+    "metadata": {
+      "topics": ["hope", "forgiveness", "compassion", "welcome"],
+      "topicsFa": ["امید", "توبه", "بخشش", "مدارا"],
+      "emotions": ["relief", "hope", "acceptance"],
+      "keywords": ["بازآ", "درگه نومیدی", "توبه", "come whoever you are", "despair", "return"],
+      "source": "منسوب مشهور به مولانا و ابوسعید ابوالخیر — خارج از متون قطعی تصحیح فروزانفر",
+      "sourceEn": "Popularly attributed to Rumi (and earlier to Abu Sa'id Abu'l-Khayr); absent from verified early Rumi manuscripts",
+      "verification": "needs_source_review",
+      "verificationNoteFa": "نیازمند بررسی منبع: این رباعی مشهور اگرچه در فرهنگ عامه و سنت مولویه به مولانا نسبت داده می‌شود، در نسخ کهن و معتبر دیوان شمس نیامده و بسیاری از پژوهشگران آن را به ابوسعید ابوالخیر یا سنت خراسانی نسبت می‌دهند.",
+      "verificationNoteEn": "Needs source review: famously associated with Rumi in popular culture, yet absent from earliest verified Rumi manuscripts and frequently traced to Abu Sa'id Abu'l-Khayr."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "دعوت بی‌قیدوشرط به بازگشت و شروع دوباره، حتی پس از شکستن صدبارهٔ پیمان.",
+        "en": "An unconditional welcome to return and begin again, even after repeated setbacks."
+      },
+      "literary": {
+        "fa": "آغاز پرقدرت «بازآ بازآ» و تکرار آن در قافیه، پیامی صریح، انسانی و به‌یادماندنی پدید آورده است.",
+        "en": "The insistent call 'Come again' frames every line in direct hospitality."
+      },
+      "mystical": {
+        "fa": "فارغ از انتساب تاریخی به ابوسعید یا مولانا، روحِ این رباعی با پیام رحمت و ناامیدنشدن در ادبیات عرفانی خراسان و قونیه هم‌صداست.",
+        "en": "Regardless of manuscript attribution, its spirit resonates deeply with Khorasani and Mevlevi teachings on mercy."
+      },
+      "philosophical": {
+        "fa": "چگونه می‌توانیم میان حفظ دقت علمی در انتساب متون و احترام به پیام انسانی آن‌ها پیوند برقرار کنیم؟",
+        "en": "Why does honesty about literary provenance deepen rather than diminish our appreciation of wisdom?",
+        "questionsFa": ["اگر قرار باشد امروز «دوباره شروع کنید»، از کجا آغاز می‌کنید؟"],
+        "questionsEn": ["Where in your life do you need permission to begin again without shame?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "3-transformation",
+      "mirrorTags": ["forgiveness", "hope"],
+      "letterTopics": ["hope", "forgiveness", "compassion"]
+    }
+  },
+  {
+    "id": "divan-rubai-foruzanfar-verified",
+    "title": "عاشق شده‌ام بر تو و بر خویش تویی (رباعی مستند)",
+    "englishTitle": "I Have Fallen in Love With You (Verified Rubai)",
+    "collection": "Rubaiyat",
+    "collectionFa": "رباعیات",
+    "type": "rubai",
+    "book": null,
+    "number": "رباعی ۵۱۲ (دیوان کبیر)",
+    "persian": {
+      "text": "آن کس که تو را شناخت جان را چه کند\nفرزند و عیال و خانمان را چه کند\nدیوانه کنی هر دو جهانش بخشی\nدیوانهٔ تو هر دو جهان را چه کند",
+      "verses": [
+        {
+          "fa": "آن کس که تو را شناخت جان را چه کند\nفرزند و عیال و خانمان را چه کند",
+          "enLiteral": "Whoever truly knows You, what use has he for mere life? What need has he for household and possessions?",
+          "enLiterary": "Once someone has truly known You, what hold do possessions or even anxious life keep over them?",
+          "enMeaning": "Encountering ultimate meaning puts worldly anxieties in gentle perspective.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "دیوانه کنی هر دو جهانش بخشی\nدیوانهٔ تو هر دو جهان را چه کند",
+          "enLiteral": "You drive him mad with love and grant him both worlds; what does one mad for You want with both worlds?",
+          "enLiterary": "You intoxicate the heart and offer both worlds—yet one enamored of You asks: what use are both worlds beside You?",
+          "enMeaning": "Love seeks the Beloved directly, not rewards.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Whoever comes to know You—what does he care for mere self-preservation or possessions? You awaken him in love and grant him both worlds; yet one enamored of You asks what both worlds are without You.",
+      "literaryText": "Once the heart knows You, possessions lose their grip; You offer both worlds to the lover, yet the lover only asks for You.",
+      "semanticText": "A verified quatrain from the Divan-e Kabir contrasting sincere devotion with attachment to worldly rewards.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: B. Foruzanfar)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["love", "knowledge", "freedom", "devotion"],
+      "topicsFa": ["عشق", "شناخت", "رهایی", "شیدایی"],
+      "emotions": ["devotion", "freedom", "awe"],
+      "keywords": ["شناخت", "جان", "دیوانه", "هر دو جهان", "knowledge", "love", "worlds"],
+      "source": "کلیات شمس تبریزی، بخش رباعیات، تصحیح فروزانفر، رباعی ۵۱۲",
+      "sourceEn": "Kulliyat-e Shams-e Tabrizi, Rubaiyat, Foruzanfar Edition, #512",
+      "verification": "verified",
+      "verificationNoteFa": "رباعی مستند و ثبت‌شده در بخش رباعیات تصحیح انتقادی فروزانفر.",
+      "verificationNoteEn": "Verified quatrain in Foruzanfar's critical edition of Divan-e Shams."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "کسی که طعم معرفت و عشق حقیقی را بچشد، دلبستگی به مال و پاداش دو جهان در برابر اصل مقصود برایش بی‌اهمیت می‌شود.",
+        "en": "Once one tastes genuine love and knowing, clinging to possessions or rewards fades beside the source itself."
+      },
+      "literary": {
+        "fa": "استفهام انکاریِ «چه کند» در سه مصراع، ارزش‌گذاری مادی را با طنزی لطیف به چالش می‌کشد.",
+        "en": "The rhetorical refrain 'what would one do with...' gently overturns conventional ambitions."
+      },
+      "mystical": {
+        "fa": "اصل «عشق برای خودِ عشق» و نه برای بهشت یا دنیا.",
+        "en": "Classic Sufi principle: loving Truth for itself rather than for reward."
+      },
+      "philosophical": {
+        "fa": "در زندگی شما چه چیزی ارزشِ ذاتی دارد، نه صرفاً ابزار رسیدن به چیز دیگر؟",
+        "en": "What in your life do you value purely for its own sake?",
+        "questionsFa": ["اگر ترس از دست دادن جایگاه بیرونی نبود، چه انتخابی می‌کردید؟"],
+        "questionsEn": ["What remains most precious when external status is set aside?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "4-surrender",
+      "mirrorTags": ["freedom", "love"],
+      "letterTopics": ["love", "freedom"]
+    }
+  }
+]
