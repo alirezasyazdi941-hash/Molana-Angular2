@@ -1,0 +1,295 @@
+[
+  {
+    "id": "fihi-ma-fihi-01-what-you-seek",
+    "title": "آنچه در جست‌وجوی آنی (فیه ما فیه)",
+    "englishTitle": "On Seeking and Inner Readiness (Fihi Ma Fihi)",
+    "collection": "Fihi Ma Fihi",
+    "collectionFa": "فیه ما فیه",
+    "type": "prose",
+    "book": null,
+    "number": "فصل دوم",
+    "persian": {
+      "text": "در دلِ هر کس که دردی و طلبی هست، همان درد گواه آن است که مقصود نزدیک است؛ زیرا اگر مقصود در باطن کششی نداشت، در دلِ طالب جست‌وجویی پدید نمی‌آمد. آدمی را چون تشنگی در افتاد، خود گواهی است که آبی در جهان هست که آن تشنگی بدان می‌شکند.",
+      "verses": [
+        {
+          "fa": "در دلِ هر کس که دردی و طلبی هست، همان درد گواه آن است که مقصود نزدیک است؛",
+          "enLiteral": "Whenever a longing and search exists in a heart, that very ache is evidence that the sought reality is near;",
+          "enLiterary": "Wherever sincere yearning stirs inside a heart, that yearning itself testifies to the nearness of what is sought;",
+          "enMeaning": "In Rumi's prose talks, inner questioning is treated as a sign of vitality rather than failure.",
+          "ambiguousTerms": []
+        },
+        {
+          "fa": "آدمی را چون تشنگی در افتاد، خود گواهی است که آبی در جهان هست که آن تشنگی بدان می‌شکند.",
+          "enLiteral": "When thirst falls upon a human being, it is itself proof that water exists in the world by which that thirst is quenched.",
+          "enLiterary": "Human thirst is its own quiet proof that living water exists somewhere to answer it.",
+          "enMeaning": "Spiritual and existential longing corresponds to real meaning.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Wherever sincere longing and search reside in a heart, that ache testifies that what is sought is near. When thirst arises in a human being, it is itself proof that water exists in the world to answer that thirst.",
+      "literaryText": "Thirst itself bears witness that water exists. Do not despise your inner restlessness; it is the compass pointing toward meaning.",
+      "semanticText": "Summary paraphrase grounded in Mawlana's oral discourses collected in Fihi Ma Fihi (Foruzanfar edition), preserving the original prose rhythm.",
+      "translator": "Jahan-e Molana Editorial Desk (reference: B. Foruzanfar & A.J. Arberry)",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["longing", "knowledge", "hope", "meaning"],
+      "topicsFa": ["طلب", "تشنگی", "معرفت", "امید"],
+      "emotions": ["hope", "encouragement", "reflection"],
+      "keywords": ["فیه ما فیه", "تشنگی", "طلب", "آب", "fihi ma fihi", "thirst", "seeking", "water"],
+      "source": "فیه ما فیه (مقالات مولانا)، تصحیح بدیع‌الزمان فروزانفر، خلاصه مستند مباحث طلب و تشنگی",
+      "sourceEn": "Fihi Ma Fihi (Discourses of Rumi), B. Foruzanfar Critical Edition",
+      "verification": "verified",
+      "verificationNoteFa": "برگرفته از تقریرات منثور مولانا در کتاب فیه ما فیه (تصحیح فروزانفر).",
+      "verificationNoteEn": "Grounded in Rumi's recorded prose discourses (Fihi Ma Fihi, Foruzanfar edition)."
+    },
+    "glossary": [
+      {
+        "term": "طلب",
+        "transliteration": "Talab",
+        "meaningFa": "جست‌وجو و خواست عمیق درونی",
+        "meaningEn": "Earnest seeking",
+        "mysticalNoteFa": "در فیه ما فیه، خودِ «طلب» سرمایه‌ای ارجمندتر از ادعای رسیدن است.",
+        "mysticalNoteEn": "In Rumi's discourses, sincere seeking itself is already a treasure."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "همان‌گونه که تشنگی جسمی نشانهٔ وجود آب در طبیعت است، تشنگی معنا و آرامش نیز نشان می‌دهد که پاسخ در دسترس جان هست.",
+        "en": "Just as physical thirst corresponds to real water, the soul's thirst for meaning points to real fulfillment."
+      },
+      "literary": {
+        "fa": "نثرِ صمیمی و محاوره‌ای فیه ما فیه لحن گفتار مستقیم مولانا در مجالس درس و گفت‌وگو را بازتاب می‌دهد.",
+        "en": "Unlike metered verse, Fihi Ma Fihi preserves the conversational warmth of Rumi's spoken voice."
+      },
+      "mystical": {
+        "fa": "مولانا بر خلاف کسانی که میل و نیاز را تحقیر می‌کنند، «نیاز» را کلید گشایش و جذب نعمت می‌داند.",
+        "en": "Rumi honors human need ('niyaz') as the magnet that draws grace."
+      },
+      "philosophical": {
+        "fa": "چه «تشنگی» در زندگی شما اکنون منتظر شناخته‌شدن است؟",
+        "en": "What deep longing in you deserves respect rather than dismissal?",
+        "questionsFa": ["اگر تشنگی خود را راهنما بدانید، به کدام سو اشاره می‌کند؟"],
+        "questionsEn": ["If your restlessness is a compass, where is it pointing?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "1-longing",
+      "mirrorTags": ["meaning-of-longing", "hope"],
+      "letterTopics": ["longing", "hope"]
+    }
+  },
+  {
+    "id": "majalis-saba-01-under-tongue",
+    "title": "آدمی مخفی است در زیر زبان (مجالس سبعه)",
+    "englishTitle": "A Person Lies Hidden Beneath Their Tongue (Majalis-e Sab'a)",
+    "collection": "Majalis-e Saba",
+    "collectionFa": "مجالس سبعه",
+    "type": "sermon",
+    "book": null,
+    "number": "مجلس اول",
+    "persian": {
+      "text": "در مجالس سبعه، مولانا سخن را بر محور «شناخت خویش» می‌گرداند و یادآور می‌شود که گفتار انسان آیینهٔ نیت و احوال درون اوست: تا مرد سخن نگفته باشد، عیب و هنرش نهفته باشد؛ اما آنگاه که دل به صدق و ادب آراسته گردد، کلام نیز بوی آرامش و راستی می‌گیرد.",
+      "verses": [
+        {
+          "fa": "سخن و حال دل در پیوندند؛ آنگاه که دل به صدق و ادب آراسته گردد، کلام نیز بوی آرامش و راستی می‌گیرد.",
+          "enLiteral": "Speech and the state of the heart are bound together; when the heart is adorned with honesty and courtesy, speech too carries peace and truth.",
+          "enLiterary": "Words follow the climate of the heart: when honesty and gentleness govern within, speech becomes a harbor of peace.",
+          "enMeaning": "Ethical and spiritual speech begins with cultivating inner truthfulness.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "In the Seven Sermons (Majalis-e Sab'a), Mawlana centers reflection on self-knowledge: speech mirrors the inner climate of the heart, and when the heart is grounded in truthfulness and courtesy, words carry peace.",
+      "literaryText": "Words follow the inward weather of the heart; when honesty and gentleness dwell within, speech itself heals.",
+      "semanticText": "Curated summary from Majalis-e Sab'a (edited by Tawfiq Sobhani), preserving scholarly fidelity without inventing verbatim quotations.",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["speech", "self-knowledge", "truth", "ethics"],
+      "topicsFa": ["خودشناسی", "سخن", "ادب", "راستی"],
+      "emotions": ["reflection", "calm"],
+      "keywords": ["مجالس سبعه", "زبان", "خودشناسی", "راستی", "majalis", "sermons", "speech", "truth"],
+      "source": "مجالس سبعه (هفت خطابهٔ مولانا)، تصحیح توفیق سبحانی، مجلس اول",
+      "sourceEn": "Majalis-e Sab'a (Seven Sermons), Edited by Tawfiq Sobhani, Sermon I",
+      "verification": "verified",
+      "verificationNoteFa": "بازگویی مستند از محورهای مجلس اول مجالس سبعه با پرهیز از نسبت‌دادن جملات ساختگی.",
+      "verificationNoteEn": "Documented thematic summary of Sermon I in Majalis-e Sab'a."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "زبان و سخن انسان نشانگر درون اوست و پالایش گفتار از پالایش قلب آغاز می‌شود.",
+        "en": "Our words reflect our inward state; mindful speech starts with an honest heart."
+      },
+      "literary": {
+        "fa": "مجالس سبعه شامل هفت خطابهٔ منبر مولانا با نثری آهنگین و آمیخته به ابیات فارسی و استشهادات قرآنی است.",
+        "en": "Majalis-e Sab'a preserves seven formal sermons blending rhythmic prose with poetry."
+      },
+      "mystical": {
+        "fa": "پاسداشت زبان در سنت عرفانی، گام نخست برای رسیدن به سکوتِ آگاهانه است.",
+        "en": "Guarding speech is the outer discipline that nurtures inner stillness."
+      },
+      "philosophical": {
+        "fa": "آیا پیش از سخن گفتن، مکثی برای شنیدن نیت واقعی خود می‌کنیم؟",
+        "en": "Before speaking in tension, do we pause to check the state of our own heart?",
+        "questionsFa": ["امروز چگونه می‌توانید با کلامی مهربان‌تر بار دلِ دیگری را سبک کنید؟"],
+        "questionsEn": ["How might gentler words change a conversation today?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "2-awakening",
+      "mirrorTags": ["communication", "self-knowledge"],
+      "letterTopics": ["peace", "compassion"]
+    }
+  },
+  {
+    "id": "maktubat-01-parvana-justice",
+    "title": "مکتوب به معین‌الدین پروانه درباره مدارا و خدمت (مکتوبات)",
+    "englishTitle": "Letter to Mu'in al-Din Parvana on Compassion & Stewardship (Maktubat)",
+    "collection": "Maktubat",
+    "collectionFa": "مکتوبات",
+    "type": "letter",
+    "book": null,
+    "number": "مکتوب برگزیده",
+    "persian": {
+      "text": "در مکتوبات مولانا به دولتمردان قونیه و به‌ویژه معین‌الدین پروانه، پیوسته بر دستگیری از درماندگان، پرهیز از ستم، گوش‌سپردن به درد مظلومان و پیوند دادن معنویت با مسئولیت اجتماعی تأکید شده است؛ چنان‌که می‌نویسد آسایشِ خلق و گشودن گرهِ کار افتادگان بر هر عبادت ظاهری مقدم است.",
+      "verses": [
+        {
+          "fa": "دستگیری از درماندگان و گشودن گرهِ کار افتادگان، روحِ راستین بندگی و اخلاق است.",
+          "enLiteral": "Supporting the vulnerable and untying the knots of those in hardship is the true spirit of devotion and ethics.",
+          "enLiterary": "True devotion shines when power serves mercy—lifting burdens from the vulnerable rather than seeking outward prestige.",
+          "enMeaning": "Rumi's letters show him actively advocating for ordinary citizens, debtors, and artisans in Konya.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "In his historical letters (Maktubat) addressed to officials in Konya such as Mu'in al-Din Parvana, Mawlana repeatedly urges compassion toward the vulnerable, fair judgment, and social responsibility—reminding leaders that relieving human hardship outweighs empty formality.",
+      "literaryText": "Rumi's letters reveal a mystic deeply engaged with justice: urging rulers to listen to the poor and mend broken lives.",
+      "semanticText": "Historical prose summary based on Maktubat-e Mawlana (edited by Tawfiq Sobhani).",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["justice", "compassion", "service", "society"],
+      "topicsFa": ["عدالت", "مدارا", "خدمت به خلق", "اخلاق"],
+      "emotions": ["responsibility", "compassion"],
+      "keywords": ["مکتوبات", "پروانه", "عدالت", "خدمت", "maktubat", "letters", "justice", "compassion"],
+      "source": "مکتوبات مولانا جلال‌الدین رومی، تصحیح توفیق سبحانی",
+      "sourceEn": "Maktubat-e Mawlana (Letters of Rumi), Edited by Tawfiq Sobhani",
+      "verification": "verified",
+      "verificationNoteFa": "گزارش مستند از مضامین تاریخی نامه‌های بهجاماندهٔ مولانا در مکتوبات.",
+      "verificationNoteEn": "Verified historical summary of Rumi's surviving letters (Maktubat)."
+    },
+    "glossary": [],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "نامه‌های مولانا نشان می‌دهد او تنها شاعری گوشه‌نشین نبود، بلکه با نامه‌نگاری مستقیم از حقوق نیازمندان دفاع می‌کرد.",
+        "en": "Rumi's letters demonstrate active civic care—interceding on behalf of apprentices, widows, and vulnerable neighbors."
+      },
+      "literary": {
+        "fa": "زبان مکتوبات آمیخته با ادب دیوانی سدهٔ هفتم، تواضع صادقانه و صراحت اخلاقی است.",
+        "en": "Composed in respectful 13th-century epistolary Persian paired with clear moral urgency."
+      },
+      "mystical": {
+        "fa": "در مشرب مولانا، عرفان از خدمت به خلق جدا نیست؛ دلِ روشن دستِ یاری‌گر می‌خواهد.",
+        "en": "Mysticism without kindness is hollow; spiritual awareness expresses itself in practical mercy."
+      },
+      "philosophical": {
+        "fa": "چگونه می‌توان اندیشهٔ آرامش درونی را با مسئولیت اجتماعی در برابر رنج دیگران پیوند داد؟",
+        "en": "How do inner contemplation and active care for others strengthen one another?",
+        "questionsFa": ["امروز چه گره کوچکی از کار یک انسان دیگر می‌توانیم بگشاییم؟"],
+        "questionsEn": ["What small, concrete act of kindness can turn contemplation into service today?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "5-peace",
+      "mirrorTags": ["service", "compassion"],
+      "letterTopics": ["compassion", "justice"]
+    }
+  },
+  {
+    "id": "anecdote-shams-meeting-konya",
+    "title": "دیدار نخست مولانا و شمس تبریزی (روایت تاریخی مناقب‌العارفين)",
+    "englishTitle": "The First Meeting of Rumi and Shams of Tabriz (Historical Account)",
+    "collection": "Prose & Anecdotes",
+    "collectionFa": "آثار منثور و حکایات مرتبط",
+    "type": "anecdote",
+    "book": null,
+    "number": "نقل تاریخی ۶۴۲ هـ.ق",
+    "persian": {
+      "text": "در تذکره‌های تاریخی همچون «مناقب‌العارفين» شمس‌الدین افلاکی و «ولدنامه» سلطان ولد آمده است که در سال ۶۴۲ هجری قمری در شهر قونیه، شمس‌الدین تبریزی راه بر مولانا جلال‌الدین بست و پرسشی بنیادین دربارهٔ تفاوت میان «علم کتابی و تقلیدی» با «تجربهٔ زنده و بی‌واسطهٔ حقیقت» مطرح کرد. این دیدار نقطهٔ عطفی بود که مدرسِ فقه را به شاعرِ شیدای دیوان شمس و مثنوی معنوی دگرگون ساخت.",
+      "verses": [
+        {
+          "fa": "در روایت افلاکی، پرسش شمس تکانه‌ای بود که مولانا را از علمِ صرفاً کتابی به کشفِ زنده و درونی حقیقت فراخواند.",
+          "enLiteral": "In Aflaki's account, Shams's question was a catalyst calling Rumi from purely bookish learning to living inward discovery.",
+          "enLiterary": "Shams's piercing question awakened Rumi from inherited scholarship into living experience—a turning point remembered across centuries.",
+          "enMeaning": "Historical anecdote distinguishing hagiographical memory from Rumi's own direct verses.",
+          "ambiguousTerms": []
+        }
+      ]
+    },
+    "english": {
+      "text": "Historical sources such as Sultan Walad's Walad-nama and Aflaki's Manaqib al-Arifin recount that in 1244 CE (642 AH) in Konya, Shams of Tabriz met Mawlana and posed a catalytic question contrasting secondhand book knowledge with direct spiritual realization—igniting the transformation that gave rise to the Divan-e Shams and Masnavi.",
+      "literaryText": "In 1244 CE in Konya, Shams of Tabriz asked a question that turned a respected jurist into one of humanity's greatest poets of love.",
+      "semanticText": "Explicitly labeled as a historical biographical account (Aflaki / Sultan Walad) rather than direct text authored by Rumi himself.",
+      "translator": "Jahan-e Molana Editorial Desk",
+      "translationLicense": "Original Project Translation (CC BY-SA)",
+      "translationStatus": "verified"
+    },
+    "metadata": {
+      "topics": ["shams", "transformation", "knowledge", "awakening"],
+      "topicsFa": ["شمس تبریزی", "دگرگونی", "معرفت", "قونیه"],
+      "emotions": ["awe", "awakening"],
+      "keywords": ["شمس", "قونیه", "افلاکی", "ولدنامه", "حکایت", "shams", "konya", "aflaki", "meeting"],
+      "source": "مناقب‌العارفين شمس‌الدین احمد افلاکی و ولدنامهٔ سلطان ولد (نقل تاریخی دربارهٔ مولانا، نه کلام مستقیم او)",
+      "sourceEn": "Manaqib al-Arifin (Aflaki) & Walad-nama (Sultan Walad) — biographical account about Rumi",
+      "verification": "verified",
+      "verificationNoteFa": "نکتهٔ امانت پژوهشی: این بخش گزارش تاریخی منابع کهن (سلطان ولد و افلاکی) دربارهٔ زندگی مولاناست و با آثار مستقیم خود مولانا تفکیک شده است.",
+      "verificationNoteEn": "Scholarly note: clearly separated as a historical biographical account from Rumi's own compositions."
+    },
+    "glossary": [
+      {
+        "term": "مناقب‌العارفين",
+        "transliteration": "Manaqib al-Arifin",
+        "meaningFa": "کتاب تذکرهٔ سدهٔ هشتم به قلم افلاکی دربارهٔ مولانا و خاندان او",
+        "meaningEn": "14th-century hagiographical chronicle by Aflaki",
+        "mysticalNoteFa": "منبعی ارزشمند برای فضای تاریخی قونیه که پژوهشگران امروز آن را با ولدنامه و فیه ما فیه می‌سنجند.",
+        "mysticalNoteEn": "An essential historical source, read alongside Sultan Walad's more sober Walad-nama."
+      }
+    ],
+    "commentary": {
+      "apparentMeaning": {
+        "fa": "دیدار با شمس سبب شد مولانا از تکرار محفوظات به تجربهٔ زنده و شاعرانهٔ معنا گذر کند.",
+        "en": "Meeting Shams sparked Rumi's shift from formal scholarship to experiential poetry."
+      },
+      "literary": {
+        "fa": "تذکره‌های متأخر گاه عناصر تمثیلی به این دیدار افزوده‌اند؛ ازاین‌رو مقایسهٔ روایت افلاکی با سروده‌های خودِ سلطان ولد اهمیت تاریخی دارد.",
+        "en": "Historians compare Aflaki's vivid storytelling with Sultan Walad's earlier account to separate legend from core history."
+      },
+      "mystical": {
+        "fa": "«شمس» هم شخصیتی تاریخی در قونیه است و هم در شعر مولانا به آفتاب حقیقت درونی بدل می‌شود.",
+        "en": "Shams is both a real 13th-century sage and an inner sun within Rumi's poetry."
+      },
+      "philosophical": {
+        "fa": "چه پرسشی یا دیداری در زندگی شما سبب شده عادت‌های قدیمی را از نو بنگرید؟",
+        "en": "What conversation or encounter once shook you awake from routine?",
+        "questionsFa": ["میان «دانستن دربارهٔ چیزی» و «زیستنِ آن» چه فاصله‌ای می‌بینید؟"],
+        "questionsEn": ["Where do you notice a gap between knowing something intellectually and living it?"]
+      }
+    },
+    "journeys": {
+      "pathOfLoveStage": "2-awakening",
+      "mirrorTags": ["transformation", "awakening"],
+      "letterTopics": ["change", "self-knowledge"]
+    }
+  }
+]
